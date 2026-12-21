@@ -1,1 +1,8 @@
-aW1wb3J0IHsgbW91bnQgfSBmcm9tICdzdmVsdGUnOwppbXBvcnQgQXBwIGZyb20gJy4vQXBwLnN2ZWx0ZSc7Cgpjb25zdCBhcHAgPSBtb3VudChBcHAsIHsKICB0YXJnZXQ6IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdhcHAnKSwKfSk7CmV4cG9ydCBkZWZhdWx0IGFwcDsK
+import { mount } from 'svelte';
+import App from './App.svelte';
+
+const app = mount(App, {
+  target: document.getElementById('app'),
+});
+
+export default app;

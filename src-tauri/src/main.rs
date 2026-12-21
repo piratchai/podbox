@@ -1,1 +1,34 @@
-Ly8gUG9kQm94IOKAlCBUYXVyaSBtYWluIGVudHJ5IHBvaW50Cm1vZCBkZXZpY2VzOwptb2QgbWVkaWE7Cm1vZCBhcGk7Cm1vZCB1dGlsczsKCnVzZSB0YXVyaTsKCmZuIG1haW4oKSB7CiAgICBlbnZfbG9nZ2VyOjppbml0KCk7CgogICAgdGF1cmk6OkJ1aWxkZXI6OmRlZmF1bHQoKQogICAgICAgIC5wbHVnaW4odGF1cmlfcGx1Z2luX3NoZWxsOjppbml0KCkpCiAgICAgICAgLnNldHVwKHxfYXBwfCB7CiAgICAgICAgICAgIGxldCBfc2V0dGluZ3MgPSB1dGlsczo6c3RvcmFnZTo6aW5pdF9zZXR0aW5ncygpOwogICAgICAgICAgICBPaygoKSkKICAgICAgICB9KQogICAgICAgIC5pbnZva2VfaGFuZGxlcih0YXVyaTo6Z2VuZXJhdGVfaGFuZGxlciFbCiAgICAgICAgICAgIC8vIERldmljZSBvcGVyYXRpb25zCiAgICAgICAgICAgIGRldmljZXM6OmRpc2NvdmVyeTo6ZmluZF9hbGwsCiAgICAgICAgICAgIGRldmljZXM6OmRpc2NvdmVyeTo6Z2V0X2RldmljZV9pbmZvLAogICAgICAgICAgICBkZXZpY2VzOjpkaXNjb3Zlcnk6OnJlZnJlc2hfZGV2aWNlcywKICAgICAgICAgICAgLy8gTWVkaWEgb3BlcmF0aW9ucwogICAgICAgICAgICBtZWRpYTo6dGFnczo6bGlzdF9tdXNpYywKICAgICAgICAgICAgbWVkaWE6OnRhZ3M6OnJlYWRfdGFnLAogICAgICAgICAgICBtZWRpYTo6dGFnczo6d3JpdGVfdGFnLAogICAgICAgICAgICAvLyBBUEkvU2hvcAogICAgICAgICAgICBhcGk6OnNob3A6OmdldF9zaG9wX2NhdGFsb2csCiAgICAgICAgICAgIGFwaTo6c2hvcDo6cHVyY2hhc2VfdHJhY2ssCiAgICAgICAgXSkKICAgICAgICAucnVuKHRhdXJpOjpnZW5lcmF0ZV9jb250ZXh0ISgpKQogICAgICAgIC5leHBlY3QoImVycm9yIHdoaWxlIHJ1bm5pbmcgUG9kQm94Iik7Cn0K
+// PodBox — Tauri main entry point
+mod devices;
+mod media;
+mod api;
+mod utils;
+
+use tauri;
+
+fn main() {
+    env_logger::init();
+
+    tauri::Builder::default()
+        .plugin(tauri_plugin_shell::init())
+        .setup(|_app| {
+            // Load settings on startup
+            let _settings = utils::storage::init_settings();
+            Ok(())
+        })
+        .invoke_handler(tauri::generate_handler![
+            // Device operations
+            devices::discovery::find_all,
+            devices::discovery::get_device_info,
+            devices::discovery::refresh_devices,
+            // Media operations
+            media::tags::list_music,
+            media::tags::read_tag,
+            media::tags::write_tag,
+            // API/Shop operations
+            api::shop::get_shop_catalog,
+            api::shop::purchase_track,
+        ])
+        .run(tauri::generate_context!())
+        .expect("error while running PodBox");
+}

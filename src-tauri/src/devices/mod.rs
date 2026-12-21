@@ -1,1 +1,117 @@
-cHViIG1vZCBkaXNjb3Zlcnk7Cgp1c2Ugc2VyZGU6OntEZXNlcmlhbGl6ZSwgU2VyaWFsaXplfTsKCiNbZGVyaXZlKERlYnVnLCBDbG9uZSwgU2VyaWFsaXplLCBEZXNlcmlhbGl6ZSldCnB1YiBzdHJ1Y3QgSXBvZERldmljZSB7CiAgICBwdWIgaWQ6IFN0cmluZywKICAgIHB1YiBzZXJpYWxfbnVtYmVyOiBTdHJpbmcsCiAgICBwdWIgbW9kZWw6IFN0cmluZywKICAgIHB1YiBtb2RlbF9zdWZmaXg6IFN0cmluZywKICAgIHB1YiBjYXBhY2l0eTogdTY0LAogICAgcHViIHJlbWFpbl9jYXBhY2l0eTogdTY0LAogICAgcHViIGRpc2tfbGV0dGVyOiBTdHJpbmcsCiAgICBwdWIgZGlza19waHlzaWNhbDogU3RyaW5nLAogICAgcHViIG1hbnVmYWN0dXJlOiBTdHJpbmcsCiAgICBwdWIgY29sb3I6IFN0cmluZywKICAgIHB1YiBpY29uX3BhdGg6IFN0cmluZywKICAgIHB1YiBzdXBwb3J0X3RoYWlfbGFuZzogYm9vbCwKICAgIHB1YiBzdXBwb3J0X3R0czogYm9vbCwKICAgIHB1YiB5ZWFyOiB1MTYsCiAgICBwdWIgd2VlazogdTE2LAogICAgcHViIGFjY2Vzc190b2tlbjogU3RyaW5nLAogICAgcHViIHNlY3JldF90b2tlbjogU3RyaW5nLAogICAgcHViIGNkbl9lbmRwb2ludDogU3RyaW5nLAogICAgcHViIHVwZGF0ZXJfZmFtaWx5X2lkOiBTdHJpbmcsCiAgICBwdWIgaXNfaW5zdGFsbF9iZWZvcmU6IGJvb2wsCiAgICBwdWIgaXNfbWFjOiBib29sLAogICAgcHViIGZyZWVfaW5zdGFsbF9yZW1haW46IHU2NCwKICAgIHB1YiBoZWFkcGhvbmVzOiBib29sLAp9CgojW2Rlcml2ZShEZWJ1ZywgQ2xvbmUsIFNlcmlhbGl6ZSwgRGVzZXJpYWxpemUpXQpwdWIgc3RydWN0IERldmljZUxpc3QgewogICAgcHViIGRldmljZXM6IFZlYzxJcG9kRGV2aWNlPiwKICAgIHB1YiBjb3VudDogdXNpemUsCiAgICBwdWIgbGFzdF9zY2FubmVkOiBTdHJpbmcsCn0KCmltcGwgSXBvZERldmljZSB7CiAgICBwdWIgZm4gZm9ybWF0X2NhcGFjaXR5KCZzZWxmKSAtPiBTdHJpbmcgewogICAgICAgIHNpemVfc3VmZml4KHNlbGYuY2FwYWNpdHkpCiAgICB9CiAgICBwdWIgZm4gZm9ybWF0X2ZyZWVfc3BhY2UoJnNlbGYpIC0+IFN0cmluZyB7CiAgICAgICAgc2l6ZV9zdWZmaXgoc2VsZi5yZW1haW5fY2FwYWNpdHkpCiAgICB9CiAgICBwdWIgZm4gdXNlZF9zcGFjZSgmc2VsZikgLT4gdTY0IHsKICAgICAgICBzZWxmLmNhcGFjaXR5LnNhdHVyYXRpbmdfc3ViKHNlbGYucmVtYWluX2NhcGFjaXR5KQogICAgfQogICAgcHViIGZuIHVzYWdlX3BlcmNlbnQoJnNlbGYpIC0+IGY2NCB7CiAgICAgICAgaWYgc2VsZi5jYXBhY2l0eSA9PSAwIHsgcmV0dXJuIDAuMDsgfQogICAgICAgIHNlbGYudXNlZF9zcGFjZSgpIGFzIGY2NCAvIHNlbGYuY2FwYWNpdHkgYXMgZjY0ICogMTAwLjAKICAgIH0KfQoKcHViIGZuIHNpemVfc3VmZml4KG11dCBieXRlczogdTY0KSAtPiBTdHJpbmcgewogICAgY29uc3QgVU5JVFM6IFsmc3RyOyA1XSA9IFsiQiIsICJLQiIsICJNQiIsICJHQiIsICJUQiJdOwogICAgaWYgYnl0ZXMgPT0gMCB7IHJldHVybiAiMCBCIi50b19zdHJpbmcoKTsgfQogICAgbGV0IG11dCBpZHggPSAwOwogICAgd2hpbGUgYnl0ZXMgPj0gMTAyNCAmJiBpZHggPCBVTklUUy5sZW4oKSAtIDEgeyBieXRlcyAvPSAxMDI0OyBpZHggKz0gMTsgfQogICAgZm9ybWF0ISgie30ge30iLCBieXRlcywgVU5JVFNbaWR4XSkKfQoKcHViIGZuIGlzX3N1cHBvcnRfZXh0ZW5zaW9uKGV4dDogJnN0cikgLT4gYm9vbCB7CiAgICBTVVBQT1JURURfRVhURU5TSU9OUy5jb250YWlucygmZXh0LnRvX2xvd2VyY2FzZSgpLmFzX3N0cigpKQp9Cgpjb25zdCBTVVBQT1JURURfRVhURU5TSU9OUzogJlsmc3RyXSA9ICZbCiAgICAiLm1wMyIsICIubTRhIiwgIi53YXYiLCAiLmZsYWMiLCAiLm9nZyIsICIuYWFjIiwgIi5hbGFjIiwKXTsK
+// PodBox — Device Management Module
+// Handles discovery, enumeration and basic operations for connected iPod devices
+
+pub mod discovery;
+
+use serde::{Deserialize, Serialize};
+use uuid::Uuid;
+
+/// Represents a single connected iPod device
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct IpodDevice {
+    /// Unique identifier for this device instance
+    pub id: String,
+    /// Serial number (e.g., F24L10KJH8P2)
+    pub serial_number: String,
+    /// Device model name (e.g., "iPod touch 5G", "iPod classic")
+    pub model: String,
+    /// Model suffix extracted from hardware ID
+    pub model_suffix: String,
+    /// Total storage capacity in bytes
+    pub capacity: u64,
+    /// Remaining free space in bytes
+    pub remain_capacity: u64,
+    /// Windows drive letter (e.g., "I:")
+    pub disk_letter: String,
+    /// Physical device path
+    pub disk_physical: String,
+    /// Manufacturer info
+    pub manufacture: String,
+    /// Device color/icon indicator
+    pub color: String,
+    /// Icon asset path
+    pub icon_path: String,
+    /// Whether Thai language support is available on this device
+    pub support_thai_lang: bool,
+    /// Whether TTS (text-to-speech) is supported
+    pub support_tts: bool,
+    /// Year of device model release
+    pub year: u16,
+    /// Week of manufacturing
+    pub week: u16,
+    /// Access token for shop/CDN features
+    pub access_token: String,
+    /// Secret token for authentication
+    pub secret_token: String,
+    /// CDN endpoint URL
+    pub cdn_endpoint: String,
+    /// Updater family ID
+    pub updater_family_id: String,
+    /// Whether software was installed before
+    pub is_install_before: bool,
+    /// Whether this is a Mac-only compatible device
+    pub is_mac: bool,
+    /// Free install remainder space
+    pub free_install_remain: u64,
+    /// Audio input type (headphones/speaker)
+    pub headphones: bool,
+}
+
+/// List of all connected iPod devices
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct DeviceList {
+    pub devices: Vec<IpodDevice>,
+    pub count: usize,
+    pub last_scanned: String,
+}
+
+impl IpodDevice {
+    /// Calculate formatted capacity string (e.g., "32 GB")
+    pub fn format_capacity(&self) -> String {
+        size_suffix(self.capacity)
+    }
+
+    /// Calculate formatted free space string
+    pub fn format_free_space(&self) -> String {
+        size_suffix(self.remain_capacity)
+    }
+
+    /// Get total used space
+    pub fn used_space(&self) -> u64 {
+        self.capacity.saturating_sub(self.remain_capacity)
+    }
+
+    /// Calculate usage percentage
+    pub fn usage_percent(&self) -> f64 {
+        if self.capacity == 0 { return 0.0; }
+        let used = self.used_space();
+        (used as f64 / self.capacity as f64) * 100.0
+    }
+}
+
+/// Human-readable size suffix (bytes → KB/MB/GB/TB)
+pub fn size_suffix(mut bytes: u64) -> String {
+    const UNITS: [&str; 5] = ["B", "KB", "MB", "GB", "TB"];
+    if bytes == 0 { return "0 B".to_string(); }
+    let mut idx = 0;
+    while bytes >= 1024 && idx < UNITS.len() - 1 {
+        bytes /= 1024;
+        idx += 1;
+    }
+    format!("{} {}", bytes, UNITS[idx])
+}
+
+/// Check if a file extension is supported for syncing
+pub fn is_support_extension(ext: &str) -> bool {
+    SUPPORTED_EXTENSIONS.contains(&ext.to_lowercase().as_str())
+}
+
+/// Get list of all supported file extensions
+pub fn get_all_support_extensions() -> &'static [&'static str] {
+    &SUPPORTED_EXTENSIONS
+}
+
+/// Supported music/audio formats for iPod sync
+const SUPPORTED_EXTENSIONS: &[&str] = &[
+    ".mp3", ".m4a", ".wav", ".flac", ".ogg", ".aac", ".alac",
+];

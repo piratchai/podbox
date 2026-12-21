@@ -1,1 +1,3 @@
-cHViIG1vZCB0YWdzOwo=
+// PodBox — Media module entry point
+
+pub mod tags;

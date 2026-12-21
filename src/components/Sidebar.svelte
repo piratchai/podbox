@@ -1,1 +1,204 @@
-PHNjcmlwdD4KICBleHBvcnQgbGV0IGFjdGl2ZVRhYjsKCiAgY29uc3QgbmF2SXRlbXMgPSBbCiAgICB7IGlkOiAiZGFzaGJvYXJkIiwgbGFiZWw6ICJEYXNoYm9hcmQiLCBpY29uOiAiXHVEODNDXHVERkUwIiB9LAogICAgeyBpZDogInNob3AiLCBsYWJlbDogIlNob3AiLCBpY29uOiAiXHVEODNEXHVERUQyIiB9LAogICAgeyBpZDogInVzYWdlIiwgbGFiZWw6ICJVc2FnZSIsIGljb246ICJcdUQ4M0RcdURDQ0EiIH0sCiAgXTsKICAkOiBkZXZpY2VDb3VudCA9IDA7CiAgJDogY29ubmVjdGVkID0gZGV2aWNlQ291bnQgPiAwOwo8L3NjcmlwdD4KCjxuYXYgY2xhc3M9InNpZGViYXIiPgogIDxkaXYgY2xhc3M9InNpZGViYXItaGVhZGVyIj4KICAgIDxzdmcgdmlld0JveD0iMCAwIDMyIDMyIiB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIGZpbGw9Im5vbmUiPjxjaXJjbGUgY3g9IjE2IiBjeT0iMTYiIHI9IjE0IiBmaWxsPSIjNjM2NmYxIi8+PGNpcmNsZSBjeD0iMTYiIGN5PSIxNiIgcj0iNiIgZmlsbD0iI2E1YjRmYyIvPjwvc3ZnPgogICAgPGgyPlBvZEJveDwvaDI+CiAgPC9kaXY+CiAgPGRpdiBjbGFzcz0ibmF2LXNlY3Rpb24iPgogICAgeyNlYWNoIG5hdkl0ZW1zIGFzIGl0ZW19CiAgICAgIDxidXR0b24gY2xhc3M9eyRhY3RpdmVUYWIgPT09IGl0ZW0uaWQgPyAibmF2LWl0ZW0gYWN0aXZlIiA6ICJuYXYtaXRlbSJ9IG9uOmNsaWNrPXsoKSA9PiAkYWN0aXZlVGFiID0gaXRlbS5pZH0+CiAgICAgICAgPHNwYW4gY2xhc3M9Imljb24iPntpdGVtLmljb259PC9zcGFuPjxzcGFuIGNsYXNzPSJsYWJlbCI+e2l0ZW0ubGFiZWx9PC9zcGFuPgogICAgICA8L2J1dHRvbj4KICAgIHsvZWFjaH0KICA8L2Rpdj4KICA8ZGl2IGNsYXNzPSJkZXZpY2VzLXNlY3Rpb24iPgogICAgPGgzIGNsYXNzPSJzZWN0aW9uLXRpdGxlIj5EZXZpY2VzPC9oMz4KICAgIDxkaXYgY2xhc3M9ImRldmljZS1zdGF0dXMiIGNsYXNzOntjb25uZWN0ZWR9PgogICAgICA8c3BhbiBjbGFzcz0iZG90Ij48L3NwYW4+PHNwYW4+e2RldmljZUNvdW50ID4gMCA/IGRldmljZUNvdW50ICsgIiBjb25uZWN0ZWQiIDogIk5vIGlQb2QgZm91bmQifTwvc3Bhbj4KICAgIDwvZGl2PgogIDwvZGl2PgogIDxkaXYgY2xhc3M9InNpZGViYXItZm9vdGVyIj4KICAgIDxidXR0b24gY2xhc3M9ImZvb3Rlci1idG4iIG9uOmNsaWNrPXsoKSA9PiBjb25zb2xlLmxvZygicmVmcmVzaCIpfT5SZWZyZXNoPC9idXR0b24+CiAgICA8YnV0dG9uIGNsYXNzPSJmb290ZXItYnRuIiBvbjpjbGljaz17KCkgPT4gYWxlcnQoIlBvZEJveCB2MC4xLjAiKX0gPkFib3V0PC9idXR0b24+CiAgPC9kaXY+CjwvbmF2Pg==
+<script>
+  // Sidebar — Navigation component
+  // Uses Svelte 5 rungs + two-way binding on activeTab
+  
+  export let activeTab;
+  
+  const navItems = [
+    { id: 'dashboard', label: 'Dashboard', icon: '🏠' },
+    { id: 'shop', label: 'Shop', icon: '🛍️' },
+    { id: 'usage', label: 'Usage', stats: '47', icon: '📊' },
+  ];
+
+  $: deviceCount = 0; // Would come from store.deviceList.length
+  $: connected = deviceCount > 0;
+
+  function handleRefresh() {
+    console.log('🔄 Refresh USB devices');
+  }
+
+  function handleAbout() {
+    alert('PodBox v0.1.0\nA modern iPod management suite.\nBuilt with Rust + Tauri.');
+  }
+</script>
+
+<nav class="sidebar">
+  <!-- App Header -->
+  <div class="sidebar-header">
+    <div class="logo">
+      <svg viewBox="0 0 32 32" width="32" height="32" fill="none">
+        <circle cx="16" cy="16" r="14" fill="#6366f1"/>
+        <circle cx="16" cy="16" r="6" fill="#a5b4fc"/>
+      </svg>
+    </div>
+    <h2>PodBox</h2>
+  </div>
+
+  <!-- Navigation Items -->
+  <div class="nav-section">
+    {#each navItems as item}
+      <button
+        class={`nav-item {$activeTab === item.id ? 'active' : ''}`}
+        on:click={() => $activeTab = item.id}
+      >
+        <span class="icon">{item.icon}</span>
+        <span class="label">{item.label}</span>
+        {#if item.stats}
+          <span class="badge">{item.stats}</span>
+        {/if}
+      </button>
+    {/each}
+  </div>
+
+  <!-- Device Status -->
+  <div class="devices-section">
+    <h3 class="section-title">Devices</h3>
+    <div class="device-status" class:{connected}>
+      <span class="dot"></span>
+      <span>{deviceCount > 0 ? `${deviceCount} connected` : 'No iPod found'}</span>
+    </div>
+  </div>
+
+  <!-- Footer Actions -->
+  <div class="sidebar-footer">
+    <button class="footer-btn" on:click={handleRefresh}>
+      <span class="icon">🔄</span>
+      <span>Refresh</span>
+    </button>
+    <button class="footer-btn" on:click={handleAbout}>
+      <span class="icon">ℹ️</span>
+      <span>About</span>
+    </button>
+  </div>
+</nav>
+
+<style>
+  .sidebar {
+    width: 220px;
+    min-width: 220px;
+    background: var(--sidebar-bg);
+    border-right: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+  }
+
+  .sidebar-header {
+    padding: 20px 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .sidebar-header h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.5px;
+  }
+
+  .nav-section {
+    padding: 8px;
+    flex: 1;
+  }
+
+  .section-title {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-muted);
+    margin: 12px 8px 8px;
+  }
+
+  .nav-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 10px 12px;
+    border: none;
+    background: transparent;
+    color: var(--text-secondary);
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.15s ease;
+  }
+
+  .nav-item:hover {
+    background: var(--hover-bg);
+    color: var(--text-primary);
+  }
+
+  .nav-item.active {
+    background: var(--accent-color);
+    color: white;
+  }
+
+  .nav-item .icon {
+    font-size: 16px;
+    width: 20px;
+    text-align: center;
+  }
+
+  .badge {
+    margin-left: auto;
+    background: rgba(255,255,255,0.15);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 11px;
+  }
+
+  .devices-section {
+    padding: 8px;
+    border-top: 1px solid var(--border-color);
+  }
+
+  .device-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+
+  .device-status.connected .dot {
+    background: #4ade80;
+    box-shadow: 0 0 8px rgba(74, 222, 128, 0.4);
+  }
+
+  .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #ef4444;
+    transition: all 0.3s ease;
+  }
+
+  .sidebar-footer {
+    padding: 8px;
+    border-top: 1px solid var(--border-color);
+  }
+
+  .footer-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    padding: 8px 12px;
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    font-size: 13px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: all 0.15s;
+  }
+
+  .footer-btn:hover {
+    background: var(--hover-bg);
+    color: var(--text-secondary);
+  }
+</style>

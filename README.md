@@ -1,1 +1,84 @@
-IyBQb2RCb3gKCkEgbW9kZXJuLCBvcGVuLXNvdXJjZSBpUG9kIG1hbmFnZW1lbnQgc3VpdGUg4oCUIHJld3JpdHRlbiBpbiBSdXN0ICsgVGF1cmkuCgojIyBGZWF0dXJlcwoKLSAqKkRldmljZSBNYW5hZ2VtZW50Kiog4oCUIERpc2NvdmVyIGFuZCBjb25uZWN0IHRvIEFwcGxlIGlQb2QgZGV2aWNlcyB2aWEgVVNCCi0gKipNdXNpYyBMaWJyYXJ5Kiog4oCUIEJyb3dzZSwgc2NhbiwgYW5kIG1hbmFnZSBtdXNpYyBvbiBjb25uZWN0ZWQgaVBvZHMKLSAqKklEMyBUYWcgRWRpdG9yKiog4oCUIFJlYWQgYW5kIGVkaXQgYXVkaW8gbWV0YWRhdGEgKGFydGlzdCwgYWxidW0sIGdlbnJlLCBjb3ZlciBhcnQpCi0gKipNdXNpYyBTaG9wKiog4oCUIFB1cmNoYXNlIGFuZCBzeW5jIHRyYWNrcyBkaXJlY3RseSB0byB5b3VyIGRldmljZQotICoqVXNhZ2UgU3RhdGlzdGljcyoqIOKAlCBUcmFjayBsaXN0ZW5pbmcgaGFiaXRzLCBnZW5yZXMsIGFuZCBhcnRpc3QgYnJlYWtkb3ducwotICoqTW9kZXJuIFVJKiog4oCUIERhcmsgdGhlbWUgYnkgZGVmYXVsdCwgcmVzcG9uc2l2ZSBsYXlvdXQsIHNtb290aCBhbmltYXRpb25zCgojIyBUZWNoIFN0YWNrCgp8IExheWVyIHwgVGVjaG5vbG9neSB8CnwtLS0tLS0tfC0tLS0tLS0tLS0tLXwKfCBMYW5ndWFnZSB8IFJ1c3QgMjAyMSB8CnwgR1VJIHwgVGF1cmkgdjIgKyBXZWJ2aWV3MiB8CnwgRnJvbnRlbmQgfCBTdmVsdGUgNSArIFZpdGUgfAp8IFVTQiB8IHJ1c2IgKGxpYnVzYi1ycykgfAp8IElEMyBUYWdzIHwgaWQzIGNyYXRlIHwKfCBIVFRQIHwgcmVxd2VzdCB8CgojIyBHZXR0aW5nIFN0YXJ0ZWQKCmBgYGJhc2gKbnBtIGluc3RhbGwKY2Qgc3JjLXRhdXJpICYmIGNhcmdvIGZldGNoICYmIGNkIC4uCm5wbSBydW4gdGF1cmk6ZGV2CmBgYAoKIyMgQnVpbGRpbmcKCmBgYGJhc2gKbnBtIHJ1biB0YXVyaTpidWlsZApgYGAKCiMjIExpY2Vuc2UKCk1JVCDigJQgT3BlbiBzb3VyY2UKCkJ1aWx0IHdpdGggbG92ZSB1c2luZyBSdXN0ICYgU3ZlbHRlLg==
+# PodBox
+
+A modern, open-source iPod management suite — rewritten in Rust + Tauri.
+
+> The original [iPod Box](https://ipod.zugetor.com) was a Windows-only WinForms application. PodBox is a complete redesign with a clean UI, cross-platform support (Windows/macOS/Linux), and modular architecture.
+
+## Features
+
+- **Device Management** — Discover and connect to Apple iPod devices via USB
+- **Music Library** — Browse, scan, and manage music on connected iPods
+- **ID3 Tag Editor** — Read and edit audio metadata (artist, album, genre, cover art)
+- **Music Shop** — Purchase and sync tracks directly to your device
+- **Usage Statistics** — Track listening habits, genres, and artist breakdowns
+- **Modern UI** — Dark theme by default, responsive layout, smooth animations
+
+## Architecture
+
+```
+┌───────────────────────────────────────┐
+│            Frontend (Svelte)           │
+│  Sidebar | Dashboard | Shop | Usage   │
+└───────────────┬───────────────────────┘
+                │  tauri::invoke
+┌───────────────▼───────────────────────┐
+│         Backend (Rust / Tauri)         │
+│  ┌──────────┬──────────┬─────────────┐│
+│  │ devices/ │  media/  │    api/     ││
+│  │ discovery│  tags    │   shop      ││
+│  └──────────┴──────────┴─────────────┘│
+└───────────────────────────────────────┘
+         ↓              ↓              ↓
+    libusb/rusb    ID3 parsing    HTTP client
+```
+
+## Getting Started
+
+### Prerequisites
+
+- [Rust](https://rustup.rs/) (latest stable)
+- [Node.js](https://nodejs.org/) 18+
+- [Tauri CLI](https://tauri.app/v1/guides/getting-started/prerequisites/)
+
+### Install dependencies
+
+```bash
+npm install
+cd src-tauri && cargo fetch && cd ..
+```
+
+### Development
+
+```bash
+npm run tauri:dev
+```
+
+### Build for production
+
+```bash
+npm run tauri:build
+```
+
+## Tech Stack
+
+| Layer        | Technology          |
+|-------------|--------------------|
+| Language    | Rust 2021 edition   |
+| GUI Framework | Tauri v2 + Webview2 |
+| Frontend    | Svelte 4 + Vite     |
+| USB Access  | rusb (libusb-rs)    |
+| ID3 Tags    | Pure Rust parser (ID3v2) |
+| HTTP Client | reqwest             |
+| Serialization | serde              |
+
+## License
+
+MIT — Feel free to use, modify, and distribute.
+
+## Credits
+
+This project is a rewrite inspired by [iPod Box](https://ipod.zugetor.com). All proprietary code has been removed. No ipod.zugetor.com functionality or branding remains.
+
+---
+
+Built with ❤️ using Rust & Svelte.

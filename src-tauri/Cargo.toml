@@ -1,1 +1,33 @@
-W3BhY2thZ2VdCm5hbWUgPSAicG9kYm94Igp2ZXJzaW9uID0gIjAuMS4wIgplZGl0aW9uID0gIjIwMjEiCmRlc2NyaXB0aW9uID0gIk1vZGVybiBpUG9kIG1hbmFnZW1lbnQgc3VpdGUg4oCUIHJld3JpdHRlbiBpbiBSdXN0ICsgVGF1cmkiCmxpY2Vuc2UgPSAiTUlUIgoKW2RlcGVuZGVuY2llc10KdGF1cmkgPSB7IHZlcnNpb24gPSAiMiIsIGZlYXR1cmVzID0gW10gfQp0YXVyaS1wbHVnaW4tc2hlbGwgPSAiMiIKc2VyZGUgPSB7IHZlcnNpb24gPSAiMSIsIGZlYXR1cmVzID0gWyJkZXJpdmUiXSB9CnNlcmRlX2pzb24gPSAiMSIKcnVzYiA9ICIwLjkiCmxvZyA9ICIwLjQiCmVudl9sb2dnZXIgPSAiMC4xMSIKcmVxd2VzdCA9IHsgdmVyc2lvbiA9ICIwLjExIiwgZmVhdHVyZXMgPSBbImpzb24iXSB9CnRva2lvID0geyB2ZXJzaW9uID0gIjEiLCBmZWF0dXJlcyA9IFsiZnVsbCJdIH0KdGhpc2Vycm9yID0gIjEiCnV1aWQgPSB7IHZlcnNpb24gPSAiMSIsIGZlYXR1cmVzID0gWyJ2NCJdIH0KZGlycy1uZXh0ID0gIjIiCmlkMyA9ICIxIgoKW2Rldi1kZXBlbmRlbmNpZXNdCgpbdGFyZ2V0LidjZmcodGFyZ2V0X29zID0gIm1hY29zIiknLmRlcGVuZGVuY2llc10KY29yZS1mb3VuZGF0aW9uID0gIjAuOSIKCltwcm9maWxlLnJlbGVhc2VdCm9wdC1sZXZlbCA9IDMKbHRvID0gdHJ1ZQpzdHJpcCA9IHRydWUK
+[package]
+name = "podbox"
+version = "0.1.0"
+edition = "2021"
+description = "Modern iPod management suite — rewritten in Rust + Tauri"
+license = "MIT"
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-shell = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusb = "0.9"
+log = "0.4"
+env_logger = "0.11"
+reqwest = { version = "0.11", features = ["json"] }
+tokio = { version = "1", features = ["full"] }
+thiserror = "1"
+uuid = { version = "1", features = ["v4"] }
+dirs-next = "2"
+
+# ID3 tag library (optional, for full read/write support)
+id3 = "1"
+
+[dev-dependencies]
+
+[target.'cfg(target_os = "macos")'.dependencies]
+core-foundation = "0.9"
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true

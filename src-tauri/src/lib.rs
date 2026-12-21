@@ -1,1 +1,7 @@
-Ly8gUG9kQm94IGNvcmUgbGliCnB1YiBtb2QgZGV2aWNlczsKcHViIG1vZCBtZWRpYTsKcHViIG1vZCBhcGk7CnB1YiBtb2QgdXRpbHM7Cg==
+// PodBox — Modern iPod Management Suite
+// Core lib entry point
+
+pub mod devices;
+pub mod media;
+pub mod api;
+pub mod utils;

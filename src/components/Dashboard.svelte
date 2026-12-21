@@ -1,1 +1,255 @@
-PHNjcmlwdD4KICBleHBvcnQgbGV0IGRldmljZXMgPSBbXTsKICBleHBvcnQgbGV0IHNlbGVjdGVkRGV2aWNlID0gbnVsbDsKCiAgJDogYWN0aXZlID0gZGV2aWNlcy5sZW5ndGggPiAwID8gKHNlbGVjdGVkRGV2aWNlIHx8IGRldmljZXNbMF0pIDogbnVsbDsKICAkOiB1c2VkQnl0ZXMgPSBhY3RpdmU/LmNhcGFjaXR5IC0gYWN0aXZlPy5yZW1haW5fY2FwYWNpdHkgPz8gMDsKICAkOiBwZXJjZW50ID0gYWN0aXZlICYmIGFjdGl2ZS5jYXBhY2l0eSA+IDAgPyBNYXRoLnJvdW5kKCh1c2VkQnl0ZXMgLyBhY3RpdmUuY2FwYWNpdHkpICogMTAwKSA6IDA7CgogIGZ1bmN0aW9uIGZvcm1hdEJ5dGVzKGJ5dGVzKSB7CiAgICBpZiAoIWJ5dGVzKSByZXR1cm4gIjAgQiI7CiAgICBjb25zdCBrID0gMTAyNCwgdW5pdHMgPSBbIkIiLCJLQiIsIk1CIiwiR0IiLCJUQiJdOwogICAgY29uc3QgaSA9IE1hdGguZmxvb3IoTWF0aC5sb2coYnl0ZXMpL01hdGgubG9nKGspKTsKICAgIHJldHVybiBwYXJzZUZsb2F0KChieXRlcy9NYXRoLnBvdyhrLGkpKS50b0ZpeGVkKDEpKSArICIgIiArIHVuaXRzW2ldOwogIH0KICBmdW5jdGlvbiBjYXBpdGFsaXplKHMpIHsgcmV0dXJuIHMuY2hhckF0KDApLnRvVXBwZXJDYXNlKCkgKyBzLnNsaWNlKDEpOyB9Cjwvc2NyaXB0PgoKPGRpdiBjbGFzcz0iZGFzaGJvYXJkIj4KICA8ZGl2IGNsYXNzPSJkYXNoYm9hcmQtaGVhZGVyIj4KICAgIDxoMT5EYXNoYm9hcmQ8L2gxPgogICAgPHAgY2xhc3M9InN1YnRpdGxlIj57ZGV2aWNlcy5sZW5ndGh9IGRldmljZXtkZXZpY2VzLmxlbmd0aCAhPT0gMSA/ICJzIiA6ICIifSBjb25uZWN0ZWQ8L3A+CiAgPC9kaXY+CgogIHsjaWYgZGV2aWNlcy5sZW5ndGggPT09IDB9CiAgICA8ZGl2IGNsYXNzPSJlbXB0eS1zdGF0ZSI+CiAgICAgIDxkaXYgY2xhc3M9ImVtcHR5LWljb24iPlx1RDgzQ1x1REZFNzwvZGl2PgogICAgICA8aDM+Tm8gaVBvZCBkZXRlY3RlZDwvaDM+CiAgICAgIDxwIGNsYXNzPSJ0ZXh0LW11dGVkIj5Db25uZWN0IHlvdXIgaVBvZCBhbmQgY2xpY2sgUmVmcmVzaC48L3A+CiAgICAgIDxidXR0b24gY2xhc3M9ImJ0biBidG4tcHJpbWFyeSIgb246Y2xpY2s9eygpID0+ICRkaXNwYXRjaCgicmVmcmVzaCIpfT5SZWZyZXNoIERldmljZXM8L2J1dHRvbj4KICAgIDwvZGl2PgogIHs6ZWxzZX0KICAgIDxkaXYgY2xhc3M9ImRldmljZS1ncmlkIj4KICAgICAgeyNlYWNoIGRldmljZXMgYXMgZGV2aWNlIChkZXZpY2UuaWQpfQogICAgICAgIDxkaXYgY2xhc3M9ImRldmljZS1jYXJkIiBvbjpjbGljaz17KCkgPT4gLyogc2VsZWN0ICovfQogICAgICAgICAgPGRpdiBjbGFzcz0iZGV2aWNlLWljb24iPlx1RDgzRFx1RGNmMTwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzcz0iZGV2aWNlLWluZm8iPgogICAgICAgICAgICA8aDM+e2RldmljZS5tb2RlbH08L2gzPgogICAgICAgICAgICA8cCBjbGFzcz0ic2VyaWFsIj5TTjoge2RldmljZS5zZXJpYWxfbnVtYmVyLnN1YnN0cmluZygwLCAxMil9PC9wPgogICAgICAgICAgICA8cCBjbGFzcz0iY2FwYWNpdHkiPntmb3JtYXRCeXRlcyhkZXZpY2UuY2FwYWNpdHkpfTwvcD4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgogICAgICB7L2VhY2h9CiAgICA8L2Rpdj4KCiAgICB7I2lmIGFjdGl2ZX0KICAgICAgPGRpdiBjbGFzcz0iY2FyZCBzdG9yYWdlLWNhcmQiPgogICAgICAgIDxoMz5TdG9yYWdlPC9oMz4KICAgICAgICA8ZGl2IGNsYXNzPSJzdG9yYWdlLWJhciI+PGRpdiBjbGFzcz0iYmFyLWZpbGwiIHN0eWxlPSJ3aWR0aDoge3BlcmNlbnR9JSI+PC9kaXY+PC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0ic3RvcmFnZS1zdGF0cyI+CiAgICAgICAgICA8c3Bhbj5Vc2VkOiA8c3Ryb25nPntmb3JtYXRCeXRlcyh1c2VkQnl0ZXMpfTwvc3Ryb25nPjwvc3Bhbj4KICAgICAgICAgIDxzcGFuPkZyZWU6IDxzdHJvbmcgc3R5bGU9ImNvbG9yOiAjNGFkZTgwIj57Zm9ybWF0Qnl0ZXMoYWN0aXZlLnJlbWFpbl9jYXBhY2l0eSl9PC9zdHJvbmc+PC9zcGFuPgogICAgICAgIDwvZGl2PgogICAgICAgIDxwcm9ncmVzcyB2YWx1ZT17cGVyY2VudH0gbWF4PSIxMDAiPjwvcHJvZ3Jlc3M+CiAgICAgIDwvZGl2PgoKICAgICAgPGRpdiBjbGFzcz0iaW5mby1ncmlkIj4KICAgICAgICA8ZGl2IGNsYXNzPSJpbmZvLWl0ZW0iPjxsYWJlbD5Nb2RlbDwvbGFiZWw+PHNwYW4+e2FjdGl2ZS5tb2RlbH08L3NwYW4+PC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0iaW5mby1pdGVtIj48bGFiZWw+Q29sb3I8L2xhYmVsPjxzcGFuPntjYXBpdGFsaXplKGFjdGl2ZS5jb2xvcil9PC9zcGFuPjwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9ImluZm8taXRlbSI+PGxhYmVsPlNlcmlhbDwvbGFiZWw+PHNwYW4gY2xhc3M9Im1vbm8iPnthY3RpdmUuc2VyaWFsX251bWJlcn08L3NwYW4+PC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0iaW5mby1pdGVtIj48bGFiZWw+VGhhaSBMYW5nPC9sYWJlbD48c3Bhbj57YWN0aXZlLnN1cHBvcnRfdGhhaV9sYW5nID8gIlx1MjcwNSIgOiAiXHUyNzRDIn08L3NwYW4+PC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0iaW5mby1pdGVtIj48bGFiZWw+VFRTPC9sYWJlbD48c3Bhbj57YWN0aXZlLnN1cHBvcnRfdHRzID8gIlx1MjcwNSIgOiAiXHUyNzRDIn08L3NwYW4+PC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0iaW5mby1pdGVtIj48bGFiZWw+WWVhcjwvbGFiZWw+PHNwYW4+e2FjdGl2ZS55ZWFyfTwvc3Bhbj48L2Rpdj4KICAgICAgPC9kaXY+CgogICAgICA8ZGl2IGNsYXNzPSJhY3Rpb25zLWNhcmQgY2FyZCI+CiAgICAgICAgPGgzPlF1aWNrIEFjdGlvbnM8L2gzPgogICAgICAgIDxkaXYgY2xhc3M9ImFjdGlvbi1idXR0b25zIj4KICAgICAgICAgIDxidXR0b24gY2xhc3M9ImJ0biBidG4tc2Vjb25kYXJ5IiBvbjpjbGljaz17KCkgPT4gY29uc29sZS5sb2coInNjYW4gbXVzaWMiKX0+U2NhbiBNdXNpYzwvYnV0dG9uPgogICAgICAgICAgPGJ1dHRvbiBjbGFzcz0iYnRuIGJ0bi1zZWNvbmRhcnkiIG9uOmNsaWNrPXsoKSA9PiBjb25zb2xlLmxvZygidXBkYXRlIGluZm8iKX0+VXBkYXRlIEluZm88L2J1dHRvbj4KICAgICAgICAgIDxidXR0b24gY2xhc3M9ImJ0biBidG4tb3V0bGluZSIgb246Y2xpY2s9eygpID0+IGNvbnNvbGUubG9nKCJzeW5jIil9PlN5bmMgRmlsZXM8L2J1dHRvbj4KICAgICAgICA8L2Rpdj4KICAgICAgPC9kaXY+CiAgICB7L2lmfQogIHsvaWZ9CjwvZGl2PgoKPHN0eWxlPgouZGFzaGJvYXJkIHsgbWF4LXdpZHRoOiA5NjBweDsgbWFyZ2luOiAwIGF1dG87IH0KLmRhc2hib2FyZC1oZWFkZXIgeyBtYXJnaW4tYm90dG9tOiAyNHB4OyB9Ci5kYXNoYm9hcmQtaGVhZGVyIGgxIHsgZm9udC1zaXplOiAyNHB4OyBtYXJnaW46IDAgMCA0cHg7IH0KLmVtcHR5LXN0YXRlIHsgdGV4dC1hbGlnbjogY2VudGVyOyBwYWRkaW5nOiA4MHB4IDIwcHg7IH0KLmVtcHR5LWljb24geyBmb250LXNpemU6IDY0cHg7IG1hcmdpbi1ib3R0b206IDE2cHg7IH0KLmRldmljZS1ncmlkIHsgZGlzcGxheTogZ3JpZDsgZ3JpZC10ZW1wbGF0ZS1jb2x1bW5zOiByZXBlYXQoYXV0by1maWxsLCBtaW5tYXgoMjAwcHgsIDFmcikpOyBnYXA6IDEycHg7IG1hcmdpbi1ib3R0b206IDI0cHg7IH0KLmRldmljZS1jYXJkIHsgYmFja2dyb3VuZDogdmFyKC0tY2FyZC1iZyk7IGJvcmRlcjogMnB4IHNvbGlkIHRyYW5zcGFyZW50OyBib3JkZXItcmFkaXVzOiAxMnB4OyBwYWRkaW5nOiAxNnB4OyBjdXJzb3I6IHBvaW50ZXI7IH0KLmRldmljZS1jYXJkOmhvdmVyIHsgYm9yZGVyLWNvbG9yOiB2YXIoLS1ib3JkZXItY29sb3IpOyB0cmFuc2Zvcm06IHRyYW5zbGF0ZVkoLTJweCk7IH0KLmRldmljZS1jYXJkLnNlbGVjdGVkIHsgYm9yZGVyLWNvbG9yOiB2YXIoLS1hY2NlbnQtY29sb3IpOyB9Ci5kZXZpY2UtaWNvbiB7IGZvbnQtc2l6ZTogMzJweDsgbWFyZ2luLWJvdHRvbTogOHB4OyB9Ci5kZXZpY2UtaW5mbyBoMyB7IGZvbnQtc2l6ZTogMTRweDsgbWFyZ2luOiAwIDAgNHB4OyB9Ci5zZXJpYWwgeyBmb250LXNpemU6IDEycHg7IGNvbG9yOiB2YXIoLS10ZXh0LW11dGVkKTsgZm9udC1mYW1pbHk6IG1vbm9zcGFjZTsgbWFyZ2luOiAwIDAgMnB4OyB9Ci5jYXBhY2l0eSB7IGZvbnQtc2l6ZTogMTNweDsgZm9udC13ZWlnaHQ6IDYwMDsgbWFyZ2luOiAwOyB9Ci5zdG9yYWdlLWJhciB7IGhlaWdodDogOHB4OyBiYWNrZ3JvdW5kOiB2YXIoLS1zdXJmYWNlKTsgYm9yZGVyLXJhZGl1czogNHB4OyBvdmVyZmxvdzogaGlkZGVuOyBtYXJnaW4tYm90dG9tOiAxMnB4OyB9Ci5iYXItZmlsbCB7IGhlaWdodDogMTAwJTsgYmFja2dyb3VuZDogbGluZWFyLWdyYWRpZW50KDkwZGVnLCAjNjM2NmYxLCAjOGI1Y2Y2KTsgYm9yZGVyLXJhZGl1czogNHB4OyB9Ci5zdG9yYWdlLXN0YXRzIHsgZGlzcGxheTogZmxleDsganVzdGlmeS1jb250ZW50OiBzcGFjZS1iZXR3ZWVuOyBmb250LXNpemU6IDEzcHg7IH0KcHJvZ3Jlc3MgeyB3aWR0aDogMTAwJTsgaGVpZ2h0OiA2cHg7IGFwcGVhcmFuY2U6IG5vbmU7IG1hcmdpbi10b3A6IDhweDsgfQpwcm9ncmVzczo6LXdlYmtpdC1wcm9ncmVzcy1iYXIgeyBiYWNrZ3JvdW5kOiB2YXIoLS1zdXJmYWNlKTsgYm9yZGVyLXJhZGl1czogM3B4OyB9CnByb2dyZXNzOjotd2Via2l0LXByb2dyZXNzLXZhbHVlIHsgYmFja2dyb3VuZDogbGluZWFyLWdyYWRpZW50KDkwZGVnLCAjNjM2NmYxLCAjOGI1Y2Y2KTsgYm9yZGVyLXJhZGl1czogM3B4OyB9Ci5pbmZvLWdyaWQgeyBkaXNwbGF5OiBncmlkOyBncmlkLXRlbXBsYXRlLWNvbHVtbnM6IHJlcGVhdChhdXRvLWZpbGwsIG1pbm1heCgxNTBweCwgMWZyKSk7IGdhcDogMTJweDsgbWFyZ2luLXRvcDogMTZweDsgfQouaW5mby1pdGVtIHsgYmFja2dyb3VuZDogdmFyKC0tc3VyZmFjZSk7IHBhZGRpbmc6IDEycHg7IGJvcmRlci1yYWRpdXM6IDhweDsgfQouaW5mby1pdGVtIGxhYmVsIHsgZGlzcGxheTogYmxvY2s7IGZvbnQtc2l6ZTogMTFweDsgdGV4dC10cmFuc2Zvcm06IHVwcGVyY2FzZTsgY29sb3I6IHZhcigtLXRleHQtbXV0ZWQpOyBtYXJnaW4tYm90dG9tOiA0cHg7IH0KLmluZm8taXRlbSBzcGFuIHsgZm9udC1zaXplOiAxNHB4OyB9Ci5hY3Rpb25zLWNhcmQgeyBtYXJnaW4tdG9wOiAxNnB4OyB9Ci5hY3Rpb24tYnV0dG9ucyB7IGRpc3BsYXk6IGZsZXg7IGZsZXgtd3JhcDogd3JhcDsgZ2FwOiA4cHg7IH0KPC9zdHlsZT4=
+<script>
+  // Dashboard — Main view showing connected iPod info, storage, actions
+  
+  export let devices = [];
+  export let selectedDevice = null;
+  
+  $: active = devices.length > 0 ? (selectedDevice || devices[0]) : null;
+  $: usedBytes = active?.capacity - active?.remain_capacity ?? 0;
+  $: percent = active && active.capacity > 0 
+    ? Math.round((usedBytes / active.capacity) * 100) 
+    : 0;
+
+  function formatBytes(bytes) {
+    if (bytes === 0) return '0 B';
+    const k = 1024;
+    const units = ['B', 'KB', 'MB', 'GB', 'TB'];
+    const i = Math.floor(Math.log(bytes) / Math.log(k));
+    return parseFloat((bytes / Math.pow(k, i)).toFixed(1)) + ' ' + units[i];
+  }
+
+  function capitalize(s) {
+    return s.charAt(0).toUpperCase() + s.slice(1);
+  }
+</script>
+
+<div class="dashboard">
+  <!-- Header -->
+  <div class="dashboard-header">
+    <h1>Dashboard</h1>
+    <p class="subtitle">{devices.length} device{devices.length !== 1 ? 's' : ''} connected</p>
+  </div>
+
+  {#if devices.length === 0}
+    <!-- Empty State -->
+    <div class="empty-state">
+      <div class="empty-icon">🎧</div>
+      <h3>No iPod detected</h3>
+      <p>Connect your iPod and click Refresh to get started.</p>
+      <button class="btn btn-primary" on:click={() => $dispatch('refresh')}>
+        🔄 Refresh Devices
+      </button>
+    </div>
+  {:else}
+    <!-- Device Selection Cards -->
+    <div class="device-grid">
+      {#each devices as device (device.id)}
+        <div 
+          class={`device-card ${active?.id === device.id ? 'selected' : ''}`}
+          on:click={() => /* would set selectedDevice */}
+        >
+          <div class="device-icon">
+            <span class="emoji">📱</span>
+          </div>
+          <div class="device-info">
+            <h3>{device.model}</h3>
+            <p class="serial">SN: {device.serial_number.substring(0, 12)}…</p>
+            <p class="capacity">{formatBytes(device.capacity)}</p>
+          </div>
+        </div>
+      {/each}
+    </div>
+
+    <!-- Selected Device Details -->
+    {#if active}
+      <div class="device-detail">
+        <!-- Storage -->
+        <div class="card storage-card">
+          <h3>💾 Storage</h3>
+          
+          <div class="storage-bar">
+            <div class="bar-fill" style="width: {percent}%"></div>
+          </div>
+          
+          <div class="storage-stats">
+            <span>Used: <strong>{formatBytes(usedBytes)}</strong></span>
+            <span>Free: <strong class="free">{formatBytes(active.remain_capacity)}</strong></span>
+          </div>
+          
+          <progress value={percent} max="100"></progress>
+        </div>
+
+        <!-- Info Grid -->
+        <div class="info-grid">
+          <div class="info-item">
+            <label>Model</label>
+            <span>{active.model}</span>
+          </div>
+          <div class="info-item">
+            <label>Color</label>
+            <span>{capitalize(active.color)}</span>
+          </div>
+          <div class="info-item">
+            <label>Serial</label>
+            <span class="mono">{active.serial_number}</span>
+          </div>
+          <div class="info-item">
+            <label>Thai Support</label>
+            <span>{active.support_thai_lang ? '✅' : '❌'}</span>
+          </div>
+          <div class="info-item">
+            <label>TTS Support</label>
+            <span>{active.support_tts ? '✅' : '❌'}</span>
+          </div>
+          <div class="info-item">
+            <label>Release Year</label>
+            <span>{active.year}</span>
+          </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="actions-card">
+          <h3>⚡ Quick Actions</h3>
+          <div class="action-buttons">
+            <button class="btn btn-secondary" on:click={() => console.log('Scan music...')}>
+              🔍 Scan Music
+            </button>
+            <button class="btn btn-secondary" on:click={() => console.log('Update info...')}>
+              🔄 Update Info
+            </button>
+            <button class="btn btn-outline" on:click={() => console.log('Sync...')}>
+              📤 Sync Files
+            </button>
+          </div>
+        </div>
+      </div>
+    {/if}
+  {/if}
+</div>
+
+<style>
+  .dashboard { max-width: 960px; margin: 0 auto; }
+  
+  .dashboard-header { margin-bottom: 24px; }
+  .dashboard-header h1 { font-size: 24px; font-weight: 700; margin: 0 0 4px; }
+  .subtitle { color: var(--text-muted); margin: 0; }
+  
+  .empty-state { text-align: center; padding: 80px 20px; }
+  .empty-icon { font-size: 64px; margin-bottom: 16px; }
+  .empty-state h3 { margin: 0 0 8px; font-size: 18px; }
+  .empty-state p { color: var(--text-muted); margin-bottom: 20px; }
+  
+  .device-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  
+  .device-card {
+    background: var(--card-bg);
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 16px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  
+  .device-card:hover {
+    border-color: var(--border-color);
+    transform: translateY(-2px);
+  }
+  
+  .device-card.selected {
+    border-color: var(--accent-color);
+  }
+  
+  .device-icon { font-size: 32px; margin-bottom: 8px; }
+  .device-info h3 { font-size: 14px; margin: 0 0 4px; }
+  .device-info .serial { font-size: 12px; color: var(--text-muted); font-family: monospace; margin: 0 0 2px; }
+  .device-info .capacity { font-size: 13px; font-weight: 600; margin: 0; }
+  
+  .device-detail { display: flex; flex-direction: column; gap: 16px; }
+  
+  .card { background: var(--card-bg); border-radius: 12px; padding: 20px; }
+  .card h3 { margin: 0 0 16px; font-size: 16px; }
+  
+  .storage-bar {
+    height: 8px;
+    background: var(--surface);
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 12px;
+  }
+  
+  .bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #6366f1, #8b5cf6);
+    border-radius: 4px;
+    transition: width 0.3s ease;
+  }
+  
+  .storage-stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 13px;
+  }
+  
+  .storage-stats .free { color: #4ade80; }
+  
+  progress {
+    width: 100%;
+    height: 6px;
+    -webkit-appearance: none;
+    appearance: none;
+    border-radius: 3px;
+    margin-top: 8px;
+  }
+  
+  progress::-webkit-progress-bar { background: var(--surface); }
+  progress::-webkit-progress-value { background: linear-gradient(90deg, #6366f1, #8b5cf6); border-radius: 3px; }
+  
+  .info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 12px;
+  }
+  
+  .info-item {
+    background: var(--surface);
+    padding: 12px;
+    border-radius: 8px;
+  }
+  
+  .info-item label {
+    display: block;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--text-muted);
+    margin-bottom: 4px;
+  }
+  
+  .info-item span { font-size: 14px; font-weight: 500; }
+  .mono { font-family: monospace; font-size: 12px; }
+  
+  .action-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+  
+  .btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    font-weight: 500;
+  }
+  
+  .btn-primary { background: var(--accent-color); color: white; }
+  .btn-primary:hover { opacity: 0.9; }
+  .btn-secondary { background: var(--hover-bg); color: var(--text-primary); }
+  .btn-secondary:hover { background: var(--surface-hover); }
+  .btn-outline { background: transparent; border: 1px solid var(--border-color); color: var(--text-secondary); }
+  .btn-outline:hover { border-color: var(--accent-color); color: var(--accent-color); }
+</style>

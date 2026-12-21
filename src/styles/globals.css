@@ -1,1 +1,71 @@
-LyogUG9kQm94IEdsb2JhbCBTdHlsZXMgLSBEYXJrIFRoZW1lICovCjpyb290IHsKICAtLWJnLXByaW1hcnk6ICMwZjExMTc7CiAgLS1jYXJkLWJnOiAjMWUyMTMwOwogIC0tc2lkZWJhci1iZzogIzE2MTkyNTsKICAtLXN1cmZhY2U6ICMyNTI4MzY7CiAgLS1zdXJmYWNlLWhvdmVyOiAjMmQzMDQ0OwogIC0tYm9yZGVyLWNvbG9yOiAjMmQzMDQ0OwogIC0tdGV4dC1wcmltYXJ5OiAjZTRlNGU3OwogIC0tdGV4dC1zZWNvbmRhcnk6ICNhMWExYWE7CiAgLS10ZXh0LW11dGVkOiAjNzE3MTdhOwogIC0tYWNjZW50LWNvbG9yOiAjNjM2NmYxOwogIC0taG92ZXItYmc6IHJnYmEoOTksIDEwMiwgMjQxLCAwLjEpOwp9CltkYXRhLXRoZW1lPSJsaWdodCJdIHsKICAtLWJnLXByaW1hcnk6ICNmOGZhZmM7CiAgLS1jYXJkLWJnOiAjZmZmZmZmOwogIC0tc2lkZWJhci1iZzogI2Y4ZmFmYzsKICAtLXN1cmZhY2U6ICNlMmU4ZjA7CiAgLS1zdXJmYWNlLWhvdmVyOiAjY2JkNWUxOwogIC0tYm9yZGVyLWNvbG9yOiAjZTJlOGYwOwogIC0tdGV4dC1wcmltYXJ5OiAjMGYxNzJhOwogIC0tdGV4dC1zZWNvbmRhcnk6ICMzMzQxNTU7CiAgLS10ZXh0LW11dGVkOiAjNjQ3NDhiOwogIC0taG92ZXItYmc6IHJnYmEoOTksIDEwMiwgMjQxLCAwLjA4KTsKfQpib2R5IHsgbWFyZ2luOiAwOyBmb250LWZhbWlseTogLWFwcGxlLXN5c3RlbSwgQmxpbmtNYWNTeXN0ZW1Gb250LCBzYW5zLXNlcmlmOyB9Cjo6LXdlYmtpdC1zY3JvbGxiYXIgeyB3aWR0aDogOHB4OyB9Cjo6LXdlYmtpdC1zY3JvbGxiYXItdGh1bWIgeyBiYWNrZ3JvdW5kOiB2YXIoLS1ib3JkZXItY29sb3IpOyBib3JkZXItcmFkaXVzOiA0cHg7IH0KLm1vbm8geyBmb250LWZhbWlseTogbW9ub3NwYWNlOyB9Ci5idG4geyBwYWRkaW5nOiA4cHggMTZweDsgYm9yZGVyOiBub25lOyBib3JkZXItcmFkaXVzOiA4cHg7IGN1cnNvcjogcG9pbnRlcjsgZm9udC13ZWlnaHQ6IDUwMDsgfQouYnRuLXByaW1hcnkgeyBiYWNrZ3JvdW5kOiB2YXIoLS1hY2NlbnQtY29sb3IpOyBjb2xvcjogd2hpdGU7IH0KLmJ0bi1zZWNvbmRhcnkgeyBiYWNrZ3JvdW5kOiB2YXIoLS1ob3Zlci1iZyk7IGNvbG9yOiB2YXIoLS10ZXh0LXByaW1hcnkpOyB9Ci5idG4tb3V0bGluZSB7IGJhY2tncm91bmQ6IHRyYW5zcGFyZW50OyBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1ib3JkZXItY29sb3IpOyBjb2xvcjogdmFyKC0tdGV4dC1zZWNvbmRhcnkpOyB9Ci5jYXJkIHsgYmFja2dyb3VuZDogdmFyKC0tY2FyZC1iZyk7IGJvcmRlci1yYWRpdXM6IDEycHg7IHBhZGRpbmc6IDIwcHg7IH0KLnRleHQtbXV0ZWQgeyBjb2xvcjogdmFyKC0tdGV4dC1tdXRlZCk7IH0K
+/* PodBox — Global Styles */
+
+/* Dark theme (default) */
+:root {
+  --bg-primary: #0f1117;
+  --bg-secondary: #1a1d27;
+  --card-bg: #1e2130;
+  --sidebar-bg: #161925;
+  --surface: #252836;
+  --surface-hover: #2d3044;
+  --border-color: #2d3044;
+  --text-primary: #e4e4e7;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --accent-color: #6366f1;
+  --accent-rgb: 99, 102, 241;
+  --hover-bg: rgba(99, 102, 241, 0.1);
+}
+
+/* Light theme */
+[data-theme="light"] {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #f1f5f9;
+  --card-bg: #ffffff;
+  --sidebar-bg: #f8fafc;
+  --surface: #e2e8f0;
+  --surface-hover: #cbd5e1;
+  --border-color: #e2e8f0;
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --accent-color: #6366f1;
+  --accent-rgb: 99, 102, 241;
+  --hover-bg: rgba(99, 102, 241, 0.08);
+}
+
+/* Reset & Base */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
+
+/* Common utility classes */
+.text-muted { color: var(--text-muted); }
+.text-accent { color: var(--accent-color); }
+.text-center { text-align: center; }
+.flex { display: flex; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.gap-2 { gap: 8px; }
+.gap-4 { gap: 16px; }
+.mb-4 { margin-bottom: 16px; }

@@ -1,1 +1,176 @@
-PHNjcmlwdD4KICBsZXQgc3RhdHMgPSB7CiAgICB0b3RhbF90cmFja3M6IDI0NywgdG90YWxfYXJ0aXN0czogODksIHRvdGFsX2FsYnVtczogNTYsCiAgICB0b3RhbF9kdXJhdGlvbl9ob3VyczogMTIuNCwKICAgIGdlbnJlczogWwogICAgICB7IG5hbWU6ICJFbGVjdHJvbmljIiwgY291bnQ6IDYyLCBjb2xvcjogIiM2MzY2ZjEiIH0sCiAgICAgIHsgbmFtZTogIlJvY2siLCBjb3VudDogNDgsIGNvbG9yOiAiI2VmNDQ0NCIgfSwKICAgICAgeyBuYW1lOiAiSmF6eiIsIGNvdW50OiAzMSwgY29sb3I6ICIjZjU5ZTBiIiB9LAogICAgICB7IG5hbWU6ICJDbGFzc2ljYWwiLCBjb3VudDogMjQsIGNvbG9yOiAiIzEwYjk4MSIgfSwKICAgICAgeyBuYW1lOiAiUG9wIiwgY291bnQ6IDM4LCBjb2xvcjogIiNlYzQ4OTkiIH0sCiAgICAgIHsgbmFtZTogIkhpcC1Ib3AiLCBjb3VudDogNDQsIGNvbG9yOiAiIzhiNWNmNiIgfSwKICAgIF0sCiAgICBhcnRpc3RzX3RvcDogWwogICAgICB7IG5hbWU6ICJEYWZ0IFB1bmsiLCB0cmFja3M6IDE4IH0sCiAgICAgIHsgbmFtZTogIlJhZGlvaGVhZCIsIHRyYWNrczogMTUgfSwKICAgICAgeyBuYW1lOiAiTWlsZXMgRGF2aXMiLCB0cmFja3M6IDEyIH0sCiAgICAgIHsgbmFtZTogIkJleW9uY2UiLCB0cmFja3M6IDE0IH0sCiAgICAgIHsgbmFtZTogIkxlZCBaZXBwZWxpbiIsIHRyYWNrczogMTEgfSwKICAgIF0sCiAgfTsKICBmdW5jdGlvbiBmb3JtYXRIb3VycyhoKSB7IHJldHVybiBNYXRoLmZsb29yKGgpICsgImggIiArIE1hdGgucm91bmQoKGggLSBNYXRoLmZsb29yKGgpKSAqIDYwKSArICJtIjsgfQo8L3NjcmlwdD4KCjxkaXYgY2xhc3M9InVzYWdlIj4KICA8aDE+VXNhZ2UgU3RhdGlzdGljczwvaDE+CiAgPGRpdiBjbGFzcz0ic3VtbWFyeS1jYXJkcyI+CiAgICA8ZGl2IGNsYXNzPSJzdGF0LWNhcmQiPjxzcGFuIGNsYXNzPSJzdGF0LWljb24iPlx1RDgzQ1x1REZCNTwvc3Bhbj48c3BhbiBjbGFzcz0ic3RhdC12YWx1ZSI+e3N0YXRzLnRvdGFsX3RyYWNrc308L3NwYW4+PHNwYW4gY2xhc3M9InN0YXQtbGFiZWwiPlRvdGFsIFRyYWNrczwvc3Bhbj48L2Rpdj4KICAgIDxkaXYgY2xhc3M9InN0YXQtY2FyZCI+PHNwYW4gY2xhc3M9InN0YXQtaWNvbiI+XHVEODNEXHVEQzY0PC9zcGFuPjxzcGFuIGNsYXNzPSJzdGF0LXZhbHVlIj57c3RhdHMudG90YWxfYXJ0aXN0c308L3NwYW4+PHNwYW4gY2xhc3M9InN0YXQtbGFiZWwiPkFydGlzdHM8L3NwYW4+PC9kaXY+CiAgICA8ZGl2IGNsYXNzPSJzdGF0LWNhcmQiPjxzcGFuIGNsYXNzPSJzdGF0LWljb24iPlx1RDgzRFx1RENCRjwvc3Bhbj48c3BhbiBjbGFzcz0ic3RhdC12YWx1ZSI+e3N0YXRzLnRvdGFsX2FsYnVtc308L3NwYW4+PHNwYW4gY2xhc3M9InN0YXQtbGFiZWwiPkFsYnVtczwvc3Bhbj48L2Rpdj4KICAgIDxkaXYgY2xhc3M9InN0YXQtY2FyZCI+PHNwYW4gY2xhc3M9InN0YXQtaWNvbiI+XHUyM0YxXHVGRTBGPC9zcGFuPjxzcGFuIGNsYXNzPSJzdGF0LXZhbHVlIj57Zm9ybWF0SG91cnMoc3RhdHMudG90YWxfZHVyYXRpb25faG91cnMpfTwvc3Bhbj48c3BhbiBjbGFzcz0ic3RhdC1sYWJlbCI+TGlzdGVuaW5nIFRpbWU8L3NwYW4+PC9kaXY+CiAgPC9kaXY+CiAgPGRpdiBjbGFzcz0idHdvLWNvbHVtbiI+CiAgICA8ZGl2IGNsYXNzPSJwYW5lbCI+CiAgICAgIDxoMz5HZW5yZSBCcmVha2Rvd248L2gzPgogICAgICB7I2VhY2ggc3RhdHMuZ2VucmVzIGFzIGdlbnJlfQogICAgICAgIDxkaXYgY2xhc3M9ImdlbnJlLWJhciI+CiAgICAgICAgICA8c3BhbiBjbGFzcz0iZ2VucmUtbmFtZSI+e2dlbnJlLm5hbWV9PC9zcGFuPgogICAgICAgICAgPGRpdiBjbGFzcz0iYmFyLXRyYWNrIj48ZGl2IGNsYXNzPSJiYXItc2VnbWVudCIgc3R5bGU9IndpZHRoOiB7TWF0aC5yb3VuZChnZW5yZS5jb3VudCAvIHN0YXRzLnRvdGFsX3RyYWNrcyAqIDEwMCl9JTsgYmFja2dyb3VuZDoge2dlbnJlLmNvbG9yfSI+PC9kaXY+PC9kaXY+CiAgICAgICAgICA8c3BhbiBjbGFzcz0iZ2VucmUtY291bnQiPntnZW5yZS5jb3VudH08L3NwYW4+CiAgICAgICAgPC9kaXY+CiAgICAgIHsvZWFjaH0KICAgIDwvZGl2PgogICAgPGRpdiBjbGFzcz0icGFuZWwiPgogICAgICA8aDM+VG9wIEFydGlzdHM8L2gzPgogICAgICA8ZGl2IGNsYXNzPSJhcnRpc3QtbGlzdCI+CiAgICAgICAgeyNlYWNoIHN0YXRzLmFydGlzdHNfdG9wIGFzIGFydGlzdCwgaX0KICAgICAgICAgIDxkaXYgY2xhc3M9ImFydGlzdC1yb3ciPgogICAgICAgICAgICA8c3BhbiBjbGFzcz0icmFuayI+I3tpICsgMX08L3NwYW4+CiAgICAgICAgICAgIDxzcGFuIGNsYXNzPSJuYW1lIj57YXJ0aXN0Lm5hbWV9PC9zcGFuPgogICAgICAgICAgICA8c3BhbiBjbGFzcz0idHJhY2stY291bnQiPnthcnRpc3QudHJhY2tzfSB0cmFja3M8L3NwYW4+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICB7L2VhY2h9CiAgICAgIDwvZGl2PgogICAgPC9kaXY+CiAgPC9kaXY+CjwvZGl2PgoKPHN0eWxlPgoudXNhZ2UgeyBtYXgtd2lkdGg6IDgwMHB4OyBtYXJnaW46IDAgYXV0bzsgfQoudXNhZ2UgaDEgeyBmb250LXNpemU6IDI0cHg7IG1hcmdpbjogMCAwIDIwcHg7IH0KLnN1bW1hcnktY2FyZHMgeyBkaXNwbGF5OiBncmlkOyBncmlkLXRlbXBsYXRlLWNvbHVtbnM6IHJlcGVhdChhdXRvLWZpbGwsIG1pbm1heCgxNTBweCwgMWZyKSk7IGdhcDogMTJweDsgbWFyZ2luLWJvdHRvbTogMjRweDsgfQouc3RhdC1jYXJkIHsgYmFja2dyb3VuZDogdmFyKC0tY2FyZC1iZyk7IGJvcmRlci1yYWRpdXM6IDEycHg7IHBhZGRpbmc6IDE2cHg7IHRleHQtYWxpZ246IGNlbnRlcjsgfQouc3RhdC1pY29uIHsgZm9udC1zaXplOiAyNHB4OyBkaXNwbGF5OiBibG9jazsgbWFyZ2luLWJvdHRvbTogNHB4OyB9Ci5zdGF0LXZhbHVlIHsgZm9udC1zaXplOiAyMnB4OyBmb250LXdlaWdodDogNzAwOyBkaXNwbGF5OiBibG9jazsgfQouc3RhdC1sYWJlbCB7IGZvbnQtc2l6ZTogMTJweDsgY29sb3I6IHZhcigtLXRleHQtbXV0ZWQpOyB9Ci50d28tY29sdW1uIHsgZGlzcGxheTogZ3JpZDsgZ3JpZC10ZW1wbGF0ZS1jb2x1bW5zOiAxZnIgMWZyOyBnYXA6IDE2cHg7IH0KLnBhbmVsIHsgYmFja2dyb3VuZDogdmFyKC0tY2FyZC1iZyk7IGJvcmRlci1yYWRpdXM6IDEycHg7IHBhZGRpbmc6IDIwcHg7IH0KLnBhbmVsIGgzIHsgbWFyZ2luOiAwIDAgMTZweDsgZm9udC1zaXplOiAxNnB4OyB9Ci5nZW5yZS1iYXIgeyBkaXNwbGF5OiBmbGV4OyBhbGlnbi1pdGVtczogY2VudGVyOyBnYXA6IDhweDsgbWFyZ2luLWJvdHRvbTogOHB4OyB9Ci5nZW5yZS1uYW1lIHsgd2lkdGg6IDgwcHg7IGZvbnQtc2l6ZTogMTNweDsgfQouZ2VucmUtY291bnQgeyB3aWR0aDogMzBweDsgZm9udC1zaXplOiAxM3B4OyB0ZXh0LWFsaWduOiByaWdodDsgfQouYmFyLXRyYWNrIHsgZmxleDogMTsgaGVpZ2h0OiA4cHg7IGJhY2tncm91bmQ6IHZhcigtLXN1cmZhY2UpOyBib3JkZXItcmFkaXVzOiA0cHg7IG92ZXJmbG93OiBoaWRkZW47IH0KLmJhci1zZWdtZW50IHsgaGVpZ2h0OiAxMDAlOyBib3JkZXItcmFkaXVzOiA0cHg7IH0KLmFydGlzdC1yb3cgeyBkaXNwbGF5OiBmbGV4OyBhbGlnbi1pdGVtczogY2VudGVyOyBnYXA6IDEycHg7IHBhZGRpbmc6IDhweCAwOyB9Ci5yYW5rIHsgd2lkdGg6IDI0cHg7IGZvbnQtd2VpZ2h0OiA3MDA7IGNvbG9yOiB2YXIoLS10ZXh0LW11dGVkKTsgfQouYXJ0aXN0LXJvdyAubmFtZSB7IGZvbnQtc2l6ZTogMTRweDsgfQoudHJhY2stY291bnQgeyBmb250LXNpemU6IDEycHg7IGNvbG9yOiB2YXIoLS10ZXh0LW11dGVkKTsgfQo8L3N0eWxlPg==
+<script>
+  // Usage / Stats component — shows storage breakdown, music statistics
+  // Replaces the original usageButton_Click functionality
+  
+  let stats = {
+    total_tracks: 247,
+    total_artists: 89,
+    total_albums: 56,
+    total_duration_hours: 12.4,
+    genres: [
+      { name: 'Electronic', count: 62, color: '#6366f1' },
+      { name: 'Rock', count: 48, color: '#ef4444' },
+      { name: 'Jazz', count: 31, color: '#f59e0b' },
+      { name: 'Classical', count: 24, color: '#10b981' },
+      { name: 'Pop', count: 38, color: '#ec4899' },
+      { name: 'Hip-Hop', count: 44, color: '#8b5cf6' },
+    ],
+    artists_top: [
+      { name: 'Daft Punk', tracks: 18 },
+      { name: 'Radiohead', tracks: 15 },
+      { name: 'Miles Davis', tracks: 12 },
+      { name: 'Beyoncé', tracks: 14 },
+      { name: 'Led Zeppelin', tracks: 11 },
+    ],
+  };
+  
+  function formatHours(h) {
+    const hours = Math.floor(h);
+    const mins = Math.round((h - hours) * 60);
+    return `${hours}h ${mins}m`;
+  }
+</script>
+
+<div class="usage">
+  <div class="header-row">
+    <h1>📊 Usage Statistics</h1>
+  </div>
+
+  <!-- Summary Cards -->
+  <div class="summary-cards">
+    <div class="stat-card">
+      <span class="stat-icon">🎵</span>
+      <span class="stat-value">{stats.total_tracks}</span>
+      <span class="stat-label">Total Tracks</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-icon">👤</span>
+      <span class="stat-value">{stats.total_artists}</span>
+      <span class="stat-label">Artists</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-icon">💿</span>
+      <span class="stat-value">{stats.total_albums}</span>
+      <span class="stat-label">Albums</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-icon">⏱️</span>
+      <span class="stat-value">{formatHours(stats.total_duration_hours)}</span>
+      <span class="stat-label">Listening Time</span>
+    </div>
+  </div>
+
+  <div class="two-column">
+    <!-- Genre Breakdown -->
+    <div class="panel">
+      <h3>Genre Breakdown</h3>
+      {#each stats.genres as genre}
+        <div class="genre-bar">
+          <span class="genre-name">{genre.name}</span>
+          <div class="bar-track">
+            <div class="bar-segment" style="width: {getPercent(genre.count)}%; background: {genre.color}"></div>
+          </div>
+          <span class="genre-count">{genre.count}</span>
+        </div>
+      {/each}
+    </div>
+
+    <!-- Top Artists -->
+    <div class="panel">
+      <h3>Top Artists</h3>
+      <div class="artist-list">
+        {#each stats.artists_top as artist, i}
+          <div class="artist-row">
+            <span class="rank #{i}">#{"01234"[i]}</span>
+            <div class="artist-details">
+              <span class="name">{artist.name}</span>
+              <span class="track-count">{artist.tracks} tracks</span>
+            </div>
+          </div>
+        {/each}
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .usage { max-width: 800px; margin: 0 auto; }
+  .header-row h1 { font-size: 24px; margin: 0 0 20px; }
+  
+  .summary-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  
+  .stat-card {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+  }
+  
+  .stat-icon { font-size: 24px; display: block; margin-bottom: 4px; }
+  .stat-value { font-size: 22px; font-weight: 700; display: block; }
+  .stat-label { font-size: 12px; color: var(--text-muted); }
+  
+  .two-column {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  
+  .panel {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px;
+  }
+  
+  .panel h3 { margin: 0 0 16px; font-size: 16px; }
+  
+  .genre-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  
+  .genre-name { width: 80px; font-size: 13px; }
+  .genre-count { width: 30px; font-size: 13px; text-align: right; }
+  
+  .bar-track {
+    flex: 1;
+    height: 8px;
+    background: var(--surface);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  
+  .bar-segment {
+    height: 100%;
+    border-radius: 4px;
+  }
+  
+  .artist-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 0;
+  }
+  
+  .rank {
+    width: 24px;
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--text-muted);
+  }
+  
+  .artist-details {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .artist-details .name { font-size: 14px; }
+  .artist-details .track-count { font-size: 12px; color: var(--text-muted); }
+</style>

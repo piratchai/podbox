@@ -1,1 +1,46 @@
-PHNjcmlwdD4KICBpbXBvcnQgU2lkZWJhciBmcm9tICcuL2NvbXBvbmVudHMvU2lkZWJhci5zdmVsdGUnOwogIGltcG9ydCBEYXNoYm9hcmQgZnJvbSAnLi9jb21wb25lbnRzL0Rhc2hib2FyZC5zdmVsdGUnOwogIGltcG9ydCBTaG9wIGZyb20gJy4vY29tcG9uZW50cy9TaG9wLnN2ZWx0ZSc7CiAgaW1wb3J0IFVzYWdlIGZyb20gJy4vY29tcG9uZW50cy9Vc2FnZS5zdmVsdGUnOwo8L3NjcmlwdD4KCjxkaXYgY2xhc3M9ImFwcC1sYXlvdXQiPgogIDxTaWRlYmFyIGJpbmQ6YWN0aXZlVGFiIC8+CiAgPG1haW4gY2xhc3M9Im1haW4tY29udGVudCI+CiAgICB7I2lmIGFjdGl2ZVRhYiA9PT0gJ2Rhc2hib2FyZCd9CiAgICAgIDxEYXNoYm9hcmQgLz4KICAgIHs6ZWxzZSBpZiBhY3RpdmVUYWIgPT09ICdzaG9wJ30KICAgICAgPFNob3AgLz4KICAgIHs6ZWxzZSBpZiBhY3RpdmVUYWIgPT09ICd1c2FnZSd9CiAgICAgIDxVc2FnZSAvPgogICAgey9pZn0KICA8L21haW4+CjwvZGl2PgoKPHN0eWxlPgogIC5hcHAtbGF5b3V0IHsgZGlzcGxheTogZmxleDsgaGVpZ2h0OiAxMDB2aDsgb3ZlcmZsb3c6IGhpZGRlbjsgfQogIC5tYWluLWNvbnRlbnQgeyBmbGV4OiAxOyBwYWRkaW5nOiAyNHB4OyBvdmVyZmxvdy15OiBhdXRvOyBiYWNrZ3JvdW5kOiB2YXIoLS1iZy1wcmltYXJ5KTsgfQo8L3N0eWxlPgo=
+<script>
+  import { onMount } from 'svelte';
+  import Sidebar from './components/Sidebar.svelte';
+  import Dashboard from './components/Dashboard.svelte';
+  import Shop from './components/Shop.svelte';
+  import Usage from './components/Usage.svelte';
+  import { activeTab, deviceList } from './stores/index.svelte';
+  import type { IpodDevice } from './stores/devices.svelte';
+  
+  // Use runes for derived state (Svelte 5)
+  export let selectedDevice: IpodDevice | null = $state(null);
+
+  function handleRefresh() {
+    // Would call tauri::invoke('refresh_devices') here
+    console.log('🔄 Refreshing devices...');
+  }
+
+  function handleAbout() {
+    alert('PodBox v0.1.0\nModern iPod management — Rust + Tauri + Svelte.\nMIT License.');
+  }
+
+  function handleDrop(event) {
+    event.preventDefault();
+    const files = Array.from(event.dataTransfer.files);
+    console.log('📁 Dropped:', files.map(f => f.name).join(', '));
+  }
+</script>
+
+<div class="app-layout">
+  <Sidebar bind:activeTab />
+  
+  <main class="main-content" on:dragover|preventDefault on:drop={handleDrop}>
+    {#if $activeTab === 'dashboard'}
+      <Dashboard devices={$deviceList} selectedDevice={selectedDevice} on:refresh={handleRefresh} />
+    {:else if $activeTab === 'shop'}
+      <Shop />
+    {:else if $activeTab === 'usage'}
+      <Usage />
+    {/if}
+  </main>
+</div>
+
+<style>
+  .app-layout { display: flex; height: 100vh; overflow: hidden; }
+  .main-content { flex: 1; padding: 24px; overflow-y: auto; background: var(--bg-primary); }
+</style>

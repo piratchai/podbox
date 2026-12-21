@@ -1,1 +1,3 @@
-cHViIG1vZCBzaG9wOwo=
+// PodBox — API module entry point
+
+pub mod shop;

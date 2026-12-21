@@ -1,1 +1,56 @@
-PHNjcmlwdD4KICBleHBvcnQgbGV0IG1lc3NhZ2UgPSAiIjsKICBleHBvcnQgbGV0IHR5cGUgPSAiaW5mbyI7IC8vIHN1Y2Nlc3MgfCB3YXJuaW5nIHwgZXJyb3IgfCBpbmZvCiAgZXhwb3J0IGxldCB2aXNpYmxlID0gZmFsc2U7CgogICQ6IGljb24gPSB7IHN1Y2Nlc3M6ICJcdTI3MDUiLCB3YXJuaW5nOiAiXHUyNkEwXHVGRTBGIiwgZXJyb3I6ICJcdTI3NEMiLCBpbmZvOiAiXHUyMTM5XHVGRTBGIiB9W3R5cGVdOwo8L3NjcmlwdD4KCnsjaWYgdmlzaWJsZX0KICA8ZGl2IGNsYXNzPXsiYWxlcnQgYWxlcnQtIiArIHR5cGV9IG9uOmNsaWNrPXsoKSA9PiB2aXNpYmxlID0gZmFsc2V9PgogICAgPHNwYW4gY2xhc3M9Imljb24iPntpY29ufTwvc3Bhbj4KICAgIDxzcGFuIGNsYXNzPSJtZXNzYWdlIj57bWVzc2FnZX08L3NwYW4+CiAgICA8YnV0dG9uIGNsYXNzPSJkaXNtaXNzIj4mdGltZXM7PC9idXR0b24+CiAgPC9kaXY+CnsvaWZ9Cgo8c3R5bGU+Ci5hbGVydCB7IHBvc2l0aW9uOiBmaXhlZDsgdG9wOiAyMHB4OyByaWdodDogMjBweDsgYmFja2dyb3VuZDogdmFyKC0tY2FyZC1iZyk7IGJvcmRlci1yYWRpdXM6IDEwcHg7IHBhZGRpbmc6IDEycHggMjBweDsgZGlzcGxheTogZmxleDsgYWxpZ24taXRlbXM6IGNlbnRlcjsgZ2FwOiAxMHB4OyBib3gtc2hhZG93OiAwIDRweCAyMHB4IHJnYmEoMCwwLDAsMC4zKTsgei1pbmRleDogOTk5OTsgY3Vyc29yOiBwb2ludGVyOyBhbmltYXRpb246IHNsaWRlSW4gMC4zcyBlYXNlOyB9Ci5hbGVydC1zdWNjZXNzIHsgYm9yZGVyLWxlZnQ6IDRweCBzb2xpZCAjNGFkZTgwOyB9Ci5hbGVydC13YXJuaW5nIHsgYm9yZGVyLWxlZnQ6IDRweCBzb2xpZCAjZjU5ZTBiOyB9Ci5hbGVydC1lcnJvciB7IGJvcmRlci1sZWZ0OiA0cHggc29saWQgI2VmNDQ0NDsgfQouYWxlcnQtaW5mbyB7IGJvcmRlci1sZWZ0OiA0cHggc29saWQgIzYzNjZmMTsgfQouZGlzbWlzcyB7IG1hcmdpbi1sZWZ0OiBhdXRvOyBiYWNrZ3JvdW5kOiBub25lOyBib3JkZXI6IG5vbmU7IGNvbG9yOiB2YXIoLS10ZXh0LW11dGVkKTsgZm9udC1zaXplOiAxOHB4OyBjdXJzb3I6IHBvaW50ZXI7IH0KQGtleWZyYW1lcyBzbGlkZUluIHsgZnJvbSB7IHRyYW5zZm9ybTogdHJhbnNsYXRlWCgxMDAlKTsgb3BhY2l0eTogMDsgfSB0byB7IHRyYW5zZm9ybTogdHJhbnNsYXRlWCgwKTsgb3BhY2l0eTogMTsgfSB9Cjwvc3R5bGU+
+<script>
+  // Toast notification component — replaces frmAlert from original app
+  export let message = '';
+  export let type = 'info'; // 'success' | 'warning' | 'error' | 'info'
+  export let visible = false;
+  
+  $: icon = { success: '✅', warning: '⚠️', error: '❌', info: 'ℹ️' }[type];
+  $: cls = `alert alert-{type}`;
+</script>
+
+{#if visible}
+  <div class={cls} on:click={() => visible = false}>
+    <span class="icon">{icon}</span>
+    <span class="message">{message}</span>
+    <button class="dismiss">×</button>
+  </div>
+{/if}
+
+<style>
+  .alert {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    z-index: 9999;
+    cursor: pointer;
+    animation: slideIn 0.3s ease;
+    max-width: 320px;
+    font-size: 14px;
+  }
+  
+  .alert-success { border-left: 4px solid #4ade80; }
+  .alert-warning { border-left: 4px solid #f59e0b; }
+  .alert-error   { border-left: 4px solid #ef4444; }
+  .alert-info    { border-left: 4px solid #6366f1; }
+  
+  .dismiss {
+    margin-left: auto;
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    font-size: 18px;
+    cursor: pointer;
+  }
+  
+  @keyframes slideIn {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+  }
+</style>

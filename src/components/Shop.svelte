@@ -1,1 +1,135 @@
-PHNjcmlwdD4KICBjb25zdCBjYXRhbG9nID0gWwogICAgeyBpZDogInQxIiwgdGl0bGU6ICJNaWRuaWdodCBEcml2ZSIsIGFydGlzdDogIlN5bnRod2F2ZSBDb2xsZWN0aXZlIiwgYWxidW06ICJOZW9uIExpZ2h0cyIsIGR1cmF0aW9uOiAiNDowNSIsIHByaWNlOiAiJDAuOTkiIH0sCiAgICB7IGlkOiAidDIiLCB0aXRsZTogIlN1bW1lciBCcmVlemUiLCBhcnRpc3Q6ICJDaGlsbCBWaWJlcyIsIGFsYnVtOiAiUmVsYXhhdGlvbiBTdGF0aW9uIiwgZHVyYXRpb246ICIzOjMyIiwgcHJpY2U6ICIkMC43OSIgfSwKICAgIHsgaWQ6ICJ0MyIsIHRpdGxlOiAiRWxlY3RyaWMgRHJlYW1zIiwgYXJ0aXN0OiAiUmV0cm8gRnV0dXJlIiwgYWxidW06ICJEaWdpdGFsIEFnZSIsIGR1cmF0aW9uOiAiNToxOCIsIHByaWNlOiAiJDEuMjkiIH0sCiAgICB7IGlkOiAidDQiLCB0aXRsZTogIk9jZWFuIFdhdmVzIiwgYXJ0aXN0OiAiTmF0dXJlIFNvdW5kcyIsIGFsYnVtOiAiUGVhY2VmdWwgUGxhbmV0IiwgZHVyYXRpb246ICI2OjQyIiwgcHJpY2U6ICIkMC45OSIgfSwKICAgIHsgaWQ6ICJ0NSIsIHRpdGxlOiAiQ2l0eSBMaWdodHMiLCBhcnRpc3Q6ICJVcmJhbiBFY2hvIiwgYWxidW06ICJNZXRybyBOaWdodHMiLCBkdXJhdGlvbjogIjM6NTUiLCBwcmljZTogIiQwLjk5IiB9LAogICAgeyBpZDogInQ2IiwgdGl0bGU6ICJTdGFybGlnaHQiLCBhcnRpc3Q6ICJDb3NtaWMgRHJpZnQiLCBhbGJ1bTogIkdhbGF4eSBFeHBsb3JlciIsIGR1cmF0aW9uOiAiNDoyOCIsIHByaWNlOiAiJDEuNDkiIH0sCiAgXTsKCiAgZnVuY3Rpb24gaGFuZGxlUHVyY2hhc2UodHJhY2tJZCkgewogICAgYWxlcnQoIlB1cmNoYXNlIGZsb3cgZm9yIHRyYWNrOiAiICsgdHJhY2tJZCk7CiAgfQo8L3NjcmlwdD4KCjxkaXYgY2xhc3M9InNob3AiPgogIDxkaXYgY2xhc3M9InNob3AtaGVhZGVyIj4KICAgIDxoMT5NdXNpYyBTaG9wPC9oMT4KICAgIDxidXR0b24gY2xhc3M9ImJ0biBidG4tcHJpbWFyeSI+UmVmcmVzaCBDYXRhbG9nPC9idXR0b24+CiAgPC9kaXY+CiAgPGRpdiBjbGFzcz0iY2F0YWxvZy1ncmlkIj4KICAgIHsjZWFjaCBjYXRhbG9nIGFzIHRyYWNrfQogICAgICA8ZGl2IGNsYXNzPSJ0cmFjay1jYXJkIj4KICAgICAgICA8ZGl2IGNsYXNzPSJ0cmFjay1jb3ZlciI+XHVEODNDXHVERkI1PC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0idHJhY2staW5mbyI+CiAgICAgICAgICA8aDQ+e3RyYWNrLnRpdGxlfTwvaDQ+CiAgICAgICAgICA8cCBjbGFzcz0iYXJ0aXN0Ij57dHJhY2suYXJ0aXN0fTwvcD4KICAgICAgICAgIDxwIGNsYXNzPSJhbGJ1bSI+e3RyYWNrLmFsYnVtfTwvcD4KICAgICAgICA8L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJ0cmFjay1tZXRhIj4KICAgICAgICAgIDxzcGFuIGNsYXNzPSJkdXJhdGlvbiI+e3RyYWNrLmR1cmF0aW9ufTwvc3Bhbj4KICAgICAgICAgIDxzcGFuIGNsYXNzPSJwcmljZSI+e3RyYWNrLnByaWNlfTwvc3Bhbj4KICAgICAgICA8L2Rpdj4KICAgICAgICA8YnV0dG9uIGNsYXNzPSJidG4gYnRuLXByaW1hcnkgZnVsbC13aWR0aCIgb246Y2xpY2s9eygpID0+IGhhbmRsZVB1cmNoYXNlKHRyYWNrLmlkKX0+UHVyY2hhc2UgJiBTeW5jPC9idXR0b24+CiAgICAgIDwvZGl2PgogICAgey9lYWNofQogIDwvZGl2Pgo8L2Rpdj4KCjxzdHlsZT4KLnNob3AgeyBtYXgtd2lkdGg6IDk2MHB4OyBtYXJnaW46IDAgYXV0bzsgfQouc2hvcC1oZWFkZXIgeyBkaXNwbGF5OiBmbGV4OyBqdXN0aWZ5LWNvbnRlbnQ6IHNwYWNlLWJldHdlZW47IGFsaWduLWl0ZW1zOiBjZW50ZXI7IG1hcmdpbi1ib3R0b206IDI0cHg7IH0KLnNob3AtaGVhZGVyIGgxIHsgZm9udC1zaXplOiAyNHB4OyBtYXJnaW46IDA7IH0KLmNhdGFsb2ctZ3JpZCB7IGRpc3BsYXk6IGdyaWQ7IGdyaWQtdGVtcGxhdGUtY29sdW1uczogcmVwZWF0KGF1dG8tZmlsbCwgbWlubWF4KDI4MHB4LCAxZnIpKTsgZ2FwOiAxNnB4OyB9Ci50cmFjay1jYXJkIHsgYmFja2dyb3VuZDogdmFyKC0tY2FyZC1iZyk7IGJvcmRlci1yYWRpdXM6IDEycHg7IG92ZXJmbG93OiBoaWRkZW47IHRyYW5zaXRpb246IHRyYW5zZm9ybSAwLjE1czsgfQoudHJhY2stY2FyZDpob3ZlciB7IHRyYW5zZm9ybTogdHJhbnNsYXRlWSgtM3B4KTsgfQoudHJhY2stY292ZXIgeyBoZWlnaHQ6IDEyMHB4OyBiYWNrZ3JvdW5kOiBsaW5lYXItZ3JhZGllbnQoMTM1ZGVnLCAjNjM2NmYxLCAjOGI1Y2Y2KTsgZGlzcGxheTogZmxleDsgYWxpZ24taXRlbXM6IGNlbnRlcjsganVzdGlmeS1jb250ZW50OiBjZW50ZXI7IGZvbnQtc2l6ZTogNDhweDsgfQoudHJhY2staW5mbyB7IHBhZGRpbmc6IDEycHggMTZweDsgfQoudHJhY2staW5mbyBoNCB7IG1hcmdpbjogMCAwIDRweDsgZm9udC1zaXplOiAxNXB4OyB9Ci5hcnRpc3QgeyBtYXJnaW46IDA7IGNvbG9yOiB2YXIoLS10ZXh0LW11dGVkKTsgZm9udC1zaXplOiAxM3B4OyB9Ci5hbGJ1bSB7IG1hcmdpbjogMDsgZm9udC1zaXplOiAxMnB4OyBjb2xvcjogdmFyKC0tdGV4dC1tdXRlZCk7IG9wYWNpdHk6IDAuNzsgfQoudHJhY2stbWV0YSB7IGRpc3BsYXk6IGZsZXg7IGp1c3RpZnktY29udGVudDogc3BhY2UtYmV0d2VlbjsgcGFkZGluZzogMCAxNnB4IDEycHg7IGZvbnQtc2l6ZTogMTNweDsgfQoucHJpY2UgeyBmb250LXdlaWdodDogNjAwOyBjb2xvcjogIzRhZGU4MDsgfQouZnVsbC13aWR0aCB7IHdpZHRoOiBjYWxjKDEwMCUgLSAzMnB4KTsgbWFyZ2luOiAwIDE2cHggMTZweDsgfQo8L3N0eWxlPg==
+<script>
+  // Music Shop component — browse, purchase, and sync tracks to connected iPod
+  // Replaces the original shopButton_Click functionality
+  
+  let catalog = [];
+  let loading = false;
+  let error = null;
+  
+  async function loadCatalog() {
+    loading = true;
+    error = null;
+    try {
+      // In production: tauri.invoke('get_shop_catalog', { token })
+      catalog = [
+        { id: 't1', title: 'Midnight Drive', artist: 'Synthwave Collective', album: 'Neon Lights', duration: '4:05', price: '$0.99' },
+        { id: 't2', title: 'Summer Breeze', artist: 'Chill Vibes', album: 'Relaxation Station', duration: '3:32', price: '$0.79' },
+        { id: 't3', title: 'Electric Dreams', artist: 'Retro Future', album: 'Digital Age', duration: '5:18', price: '$1.29' },
+        { id: 't4', title: 'Ocean Waves', artist: 'Nature Sounds', album: 'Peaceful Planet', duration: '6:42', price: '$0.99' },
+        { id: 't5', title: 'City Lights', artist: 'Urban Echo', album: 'Metro Nights', duration: '3:55', price: '$0.99' },
+        { id: 't6', title: 'Starlight', artist: 'Cosmic Drift', album: 'Galaxy Explorer', duration: '4:28', price: '$1.49' },
+      ];
+    } catch (e) {
+      error = e.message;
+    } finally {
+      loading = false;
+    }
+  }
+  
+  function handlePurchase(trackId) {
+    alert(`Purchase flow for track: ${trackId}`);
+  }
+</script>
+
+<div class="shop">
+  <div class="shop-header">
+    <h1>🛍️ Music Shop</h1>
+    <button class="btn btn-primary" on:click={loadCatalog}>Refresh Catalog</button>
+  </div>
+
+  {#if loading}
+    <div class="loading">Loading tracks...</div>
+  {:else if error}
+    <div class="error-banner">Error: {error}</div>
+  {:else}
+    <div class="catalog-grid">
+      {#each catalog as track}
+        <div class="track-card">
+          <div class="track-cover">
+            <span class="cover-emoji">{getEmojiForGenre(track)}</span>
+          </div>
+          <div class="track-info">
+            <h4>{track.title}</h4>
+            <p class="artist">{track.artist}</p>
+            <p class="album">{track.album}</p>
+          </div>
+          <div class="track-meta">
+            <span class="duration">{track.duration}</span>
+            <span class="price">{track.price}</span>
+          </div>
+          <button class="btn btn-primary full-width" on:click={() => handlePurchase(track.id)}>
+            🛒 Purchase & Sync
+          </button>
+        </div>
+      {/each}
+    </div>
+  {/if}
+</div>
+
+<style>
+  .shop { max-width: 960px; margin: 0 auto; }
+  
+  .shop-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+  }
+  
+  .shop-header h1 { font-size: 24px; margin: 0; }
+  
+  .catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+  }
+  
+  .track-card {
+    background: var(--card-bg);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.15s ease;
+  }
+  
+  .track-card:hover { transform: translateY(-3px); }
+  
+  .track-cover {
+    height: 120px;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+  }
+  
+  .track-info { padding: 12px 16px; }
+  .track-info h4 { margin: 0 0 4px; font-size: 15px; }
+  .artist { margin: 0; color: var(--text-muted); font-size: 13px; }
+  .album { margin: 0; font-size: 12px; color: var(--text-muted); opacity: 0.7; }
+  
+  .track-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 16px 12px;
+    font-size: 13px;
+  }
+  
+  .price {
+    font-weight: 600;
+    color: #4ade80;
+  }
+  
+  .full-width {
+    width: calc(100% - 32px);
+    margin: 0 16px 16px;
+  }
+  
+  .loading, .error-banner {
+    text-align: center;
+    padding: 40px;
+    color: var(--text-muted);
+  }
+  
+  .error-banner { color: #ef4444; }
+</style>

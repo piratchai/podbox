@@ -1,1 +1,80 @@
-Ly8gUG9kQm94IOKAlCBTaG9wIC8gQVBJIE1vZHVsZQp1c2Ugc2VyZGU6OntEZXNlcmlhbGl6ZSwgU2VyaWFsaXplfTsKCiNbZGVyaXZlKERlYnVnLCBDbG9uZSwgU2VyaWFsaXplLCBEZXNlcmlhbGl6ZSldCnB1YiBzdHJ1Y3QgU2hvcFRyYWNrIHsKICAgIHB1YiBpZDogU3RyaW5nLAogICAgcHViIHRpdGxlOiBTdHJpbmcsCiAgICBwdWIgYXJ0aXN0OiBTdHJpbmcsCiAgICBwdWIgYWxidW06IFN0cmluZywKICAgIHB1YiBnZW5yZTogU3RyaW5nLAogICAgcHViIGR1cmF0aW9uX3NlY29uZHM6IHUzMiwKICAgIHB1YiBwcmljZV9jZW50czogdTMyLAogICAgcHViIGN1cnJlbmN5OiBTdHJpbmcsCiAgICBwdWIgY292ZXJfdXJsOiBTdHJpbmcsCiAgICBwdWIgZG93bmxvYWRfdXJsOiBTdHJpbmcsCiAgICBwdWIgaXNfYXZhaWxhYmxlOiBib29sLAp9CgojW2Rlcml2ZShEZWJ1ZywgQ2xvbmUsIFNlcmlhbGl6ZSwgRGVzZXJpYWxpemUpXQpwdWIgc3RydWN0IFB1cmNoYXNlUmVzcG9uc2UgewogICAgcHViIHN1Y2Nlc3M6IGJvb2wsCiAgICBwdWIgZG93bmxvYWRfdXJsOiBPcHRpb248U3RyaW5nPiwKICAgIHB1YiBlcnJvcjogT3B0aW9uPFN0cmluZz4sCiAgICBwdWIgdHJhbnNhY3Rpb25faWQ6IFN0cmluZywKfQoKcHViIGFzeW5jIGZuIGdldF9zaG9wX2NhdGFsb2coX3Rva2VuOiAmc3RyKSAtPiBSZXN1bHQ8VmVjPFNob3BUcmFjaz4sIFN0cmluZz4gewogICAgT2sodmVjIVsKICAgICAgICBTaG9wVHJhY2sgeyBpZDogInQxIi5pbnRvKCksIHRpdGxlOiAiU2FtcGxlIFRyYWNrIDEiLmludG8oKSwgYXJ0aXN0OiAiRGVtbyBBcnRpc3QiLmludG8oKSwgYWxidW06ICJEZW1vIEFsYnVtIi5pbnRvKCksIGdlbnJlOiAiRWxlY3Ryb25pYyIuaW50bygpLCBkdXJhdGlvbl9zZWNvbmRzOiAyNDUsIHByaWNlX2NlbnRzOiA5OSwgY3VycmVuY3k6ICJVU0QiLmludG8oKSwgY292ZXJfdXJsOiAiL2NhdGFsb2cvY292ZXJfMDAxLmpwZyIuaW50bygpLCBkb3dubG9hZF91cmw6ICIvZG93bmxvYWQvdHJhY2tfMDAxLm00YSIuaW50bygpLCBpc19hdmFpbGFibGU6IHRydWUgfSwKICAgICAgICBTaG9wVHJhY2sgeyBpZDogInQyIi5pbnRvKCksIHRpdGxlOiAiU2FtcGxlIFRyYWNrIDIiLmludG8oKSwgYXJ0aXN0OiAiRGVtbyBBcnRpc3QgMiIuaW50bygpLCBhbGJ1bTogIkRlbW8gQWxidW0gMiIuaW50bygpLCBnZW5yZTogIlJvY2siLmludG8oKSwgZHVyYXRpb25fc2Vjb25kczogMTk4LCBwcmljZV9jZW50czogNzksIGN1cnJlbmN5OiAiVVNEIi5pbnRvKCksIGNvdmVyX3VybDogIi9jYXRhbG9nL2NvdmVyXzAwMi5qcGciLmludG8oKSwgZG93bmxvYWRfdXJsOiAiL2Rvd25sb2FkL3RyYWNrXzAwMi5tNGEiLmludG8oKSwgaXNfYXZhaWxhYmxlOiB0cnVlIH0sCiAgICBdKQp9CgpwdWIgYXN5bmMgZm4gcHVyY2hhc2VfdHJhY2soX3Rva2VuOiAmc3RyLCB0cmFja19pZDogJnN0cikgLT4gUmVzdWx0PFB1cmNoYXNlUmVzcG9uc2UsIFN0cmluZz4gewogICAgRXJyKCJTaG9wIGludGVncmF0aW9uIHJlcXVpcmVzIEFQSSBlbmRwb2ludCBjb25maWd1cmF0aW9uIi50b19zdHJpbmcoKSkKfQo=
+// PodBox — Shop / API Module  
+// Handles communication with music shop backend for purchasing and syncing tracks
+// Previously connected to ipod.zugetor.com — now uses a generic shop API
+
+use serde::{Deserialize, Serialize};
+
+/// A single track available in the shop catalog
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct ShopTrack {
+    pub id: String,
+    pub title: String,
+    pub artist: String,
+    pub album: String,
+    pub genre: String,
+    pub duration_seconds: u32,
+    pub price_cents: u32,
+    pub currency: String,
+    pub cover_url: String,
+    pub download_url: String,
+    pub is_available: bool,
+}
+
+/// Purchase response from the shop
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct PurchaseResponse {
+    pub success: bool,
+    pub download_url: Option<String>,
+    pub error: Option<String>,
+    pub transaction_id: String,
+}
+
+/// Fetch the current shop catalog (music available for purchase)
+pub async fn get_shop_catalog(_token: &str) -> Result<Vec<ShopTrack>, String> {
+    // In production, call the shop API endpoint
+    // GET https://api.podbox.app/v1/catalog?token=<auth_token>
+    
+    // For demo purposes, return sample data
+    Ok(vec![
+        ShopTrack {
+            id: "track_001".to_string(),
+            title: "Sample Track 1".to_string(),
+            artist: "Demo Artist".to_string(),
+            album: "Demo Album".to_string(),
+            genre: "Electronic".to_string(),
+            duration_seconds: 245,
+            price_cents: 99,
+            currency: "USD".to_string(),
+            cover_url: "/catalog/cover_001.jpg".to_string(),
+            download_url: "/download/track_001.m4a".to_string(),
+            is_available: true,
+        },
+        ShopTrack {
+            id: "track_002".to_string(),
+            title: "Sample Track 2".to_string(),
+            artist: "Demo Artist 2".to_string(),
+            album: "Demo Album 2".to_string(),
+            genre: "Rock".to_string(),
+            duration_seconds: 198,
+            price_cents: 79,
+            currency: "USD".to_string(),
+            cover_url: "/catalog/cover_002.jpg".to_string(),
+            download_url: "/download/track_002.m4a".to_string(),
+            is_available: true,
+        },
+    ])
+}
+
+/// Purchase a specific track
+pub async fn purchase_track(
+    _token: &str,
+    track_id: &str,
+) -> Result<PurchaseResponse, String> {
+    // In production, POST to the shop API
+    // POST https://api.podbox.app/v1/purchase
+    // Body: { track_id, token }
+    
+    let _ = (_token, track_id);
+    
+    Err("Shop integration requires API endpoint configuration".to_string())
+}

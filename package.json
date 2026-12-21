@@ -1,1 +1,25 @@
-ewogICJuYW1lIjogInBvZGJveCIsCiAgInZlcnNpb24iOiAiMC4xLjAiLAogICJkZXNjcmlwdGlvbiI6ICJNb2Rlcm4gaVBvZCBtYW5hZ2VtZW50IHN1aXRlIOKAlCByZXdyaXR0ZW4gaW4gUnVzdCArIFRhdXJpIiwKICAiYXV0aG9yIjogIlBvZEJveCBDb250cmlidXRvcnMiLAogICJ0eXBlIjogIm1vZHVsZSIsCiAgInNjcmlwdHMiOiB7CiAgICAiZGV2IjogInZpdGUgZGV2IiwKICAgICJidWlsZCI6ICJ2aXRlIGJ1aWxkIiwKICAgICJ0YXVyaSI6ICJ0YXVyaSIsCiAgICAidGF1cmk6ZGV2IjogInRhdXJpIGRldiIsCiAgICAidGF1cmk6YnVpbGQiOiAidGF1cmkgYnVpbGQiCiAgfSwKICAiZGVwZW5kZW5jaWVzIjogewogICAgIkB0YXVyaS1hcHBzL2FwaSI6ICJeMiIKICB9LAogICJkZXZEZXBlbmRlbmNpZXMiOiB7CiAgICAiQHN2ZWx0ZWpzL3ZpdGUtcGx1Z2luLXN2ZWx0ZSI6ICJeNCIsCiAgICAic3ZlbHRlIjogIl41IiwKICAgICJzdmVsdGUtY2hlY2siOiAiXjQiLAogICAgInR5cGVzY3JpcHQiOiAiXjUiLAogICAgInZpdGUiOiAiXjYiLAogICAgIkB0YXVyaS1hcHBzL2NsaSI6ICJeMiIKICB9Cn0K
+{
+  "name": "podbox",
+  "version": "0.1.0",
+  "description": "Modern iPod management suite — rewritten in Rust + Tauri",
+  "author": "PodBox Contributors",
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^4",
+    "svelte": "^5",
+    "svelte-check": "^4",
+    "typescript": "^5",
+    "vite": "^6",
+    "@tauri-apps/cli": "^2"
+  }
+}

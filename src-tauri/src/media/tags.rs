@@ -1,1 +1,251 @@
-Ly8gUG9kQm94IOKAlCBNdXNpYyAmIE1lZGlhIFRhZyBNYW5hZ2VtZW50IE1vZHVsZQovLyBSZWFkcyBhbmQgd3JpdGVzIElEMyB0YWdzIHVzaW5nIHRoZSBgaWQzYCBjcmF0ZSBmb3IgTVAzL000QSBzdXBwb3J0Cgp1c2Ugc2VyZGU6OntEZXNlcmlhbGl6ZSwgU2VyaWFsaXplfTsKCiNbZGVyaXZlKERlYnVnLCBDbG9uZSwgU2VyaWFsaXplLCBEZXNlcmlhbGl6ZSldCnB1YiBzdHJ1Y3QgQXVkaW9UcmFjayB7CiAgICBwdWIgaWQ6IFN0cmluZywKICAgIHB1YiBwYXRoOiBTdHJpbmcsCiAgICBwdWIgdGl0bGU6IFN0cmluZywKICAgIHB1YiBhcnRpc3Q6IFN0cmluZywKICAgIHB1YiBhbGJ1bTogU3RyaW5nLAogICAgcHViIGdlbnJlOiBTdHJpbmcsCiAgICBwdWIgeWVhcjogdTMyLAogICAgcHViIHRyYWNrX251bWJlcjogdTMyLAogICAgcHViIHRyYWNrX3RvdGFsOiB1MzIsCiAgICBwdWIgZHVyYXRpb246IHUzMiwKICAgIHB1YiBiaXRyYXRlOiB1MzIsCiAgICBwdWIgc2FtcGxlX3JhdGU6IHUzMiwKICAgIHB1YiBoYXNfY292ZXJfYXJ0OiBib29sLAogICAgcHViIGNvdmVyX3BhdGg6IE9wdGlvbjxTdHJpbmc+LAogICAgcHViIGZpbGVfc2l6ZTogdTY0LAogICAgcHViIGlzX3N1cHBvcnRlZDogYm9vbCwKfQoKLy8vIFJlYWQgSUQzIHRhZ3MgZnJvbSBhbiBhdWRpbyBmaWxlCnB1YiBmbiByZWFkX3RhZyhmaWxlX3BhdGg6ICZzdHIpIC0+IFJlc3VsdDxBdWRpb1RyYWNrLCBTdHJpbmc+IHsKICAgIGxldCBtZXRhID0gc3RkOjpmczo6bWV0YWRhdGEoZmlsZV9wYXRoKQogICAgICAgIC5tYXBfZXJyKHxlfCBmb3JtYXQhKCJDYW5ub3QgYWNjZXNzIGZpbGUgJ3t9Jzoge30iLCBmaWxlX3BhdGgsIGUpKT87CiAgICBpZiAhbWV0YS5pc19maWxlKCkgeyByZXR1cm4gRXJyKGZvcm1hdCEoIid7fScgaXMgbm90IGEgZmlsZSIsIGZpbGVfcGF0aCkpOyB9CgogICAgbWF0Y2ggaWQzOjpUYWc6OnJlYWRfZnJvbV9wYXRoKGZpbGVfcGF0aCkgewogICAgICAgIE9rKHRhZykgPT4gT2soQXVkaW9UcmFjayB7CiAgICAgICAgICAgIGlkOiB1dWlkOjpVdWlkOjpuZXdfdjQoKS50b19zdHJpbmcoKSwKICAgICAgICAgICAgcGF0aDogZmlsZV9wYXRoLnRvX3N0cmluZygpLAogICAgICAgICAgICB0aXRsZTogdGFnLnRpdGxlKCkudW53cmFwX29yKCIiKS50b19zdHJpbmcoKSwKICAgICAgICAgICAgYXJ0aXN0OiB0YWcuYXJ0aXN0KCkudW53cmFwX29yKCIiKS50b19zdHJpbmcoKSwKICAgICAgICAgICAgYWxidW06IHRhZy5hbGJ1bSgpLnVud3JhcF9vcigiIikudG9fc3RyaW5nKCksCiAgICAgICAgICAgIGdlbnJlOiB0YWcuZ2VucmUoKS51bndyYXBfb3IoIiIpLnRvX3N0cmluZygpLAogICAgICAgICAgICB5ZWFyOiB0YWcueWVhcigpLnVud3JhcF9vcigwKSwKICAgICAgICAgICAgdHJhY2tfbnVtYmVyOiB0YWcudHJhY2soKS51bndyYXBfb3IoMCkudHJ5X2ludG8oKS51bndyYXBfb3IoMCksCiAgICAgICAgICAgIHRyYWNrX3RvdGFsOiB0YWcudHJhY2tfdG90YWwoKS51bndyYXBfb3IoMCkudHJ5X2ludG8oKS51bndyYXBfb3IoMCksCiAgICAgICAgICAgIGR1cmF0aW9uOiAwLAogICAgICAgICAgICBiaXRyYXRlOiAwLAogICAgICAgICAgICBzYW1wbGVfcmF0ZTogNDQxMDAsCiAgICAgICAgICAgIGhhc19jb3Zlcl9hcnQ6IHRhZy5waWN0dXJlX2l0ZXIoKS5uZXh0KCkuaXNfc29tZSgpLAogICAgICAgICAgICBjb3Zlcl9wYXRoOiBOb25lLAogICAgICAgICAgICBmaWxlX3NpemU6IG1ldGEubGVuKCksCiAgICAgICAgICAgIGlzX3N1cHBvcnRlZDogY3JhdGU6OmRldmljZXM6OmlzX3N1cHBvcnRfZXh0ZW5zaW9uKGZpbGVfcGF0aCksCiAgICAgICAgfSksCiAgICAgICAgRXJyKGUpID0+IEVycihmb3JtYXQhKCJGYWlsZWQgdG8gcmVhZCB0YWdzIGZyb20gJ3t9Jzoge30iLCBmaWxlX3BhdGgsIGUpKSwKICAgIH0KfQoKLy8vIExpc3QgbXVzaWMgZmlsZXMgZnJvbSBhIGRpcmVjdG9yeSByZWN1cnNpdmVseQpwdWIgZm4gbGlzdF9tdXNpYyhkaXJlY3Rvcnk6ICZzdHIpIC0+IFJlc3VsdDxWZWM8QXVkaW9UcmFjaz4sIFN0cmluZz4gewogICAgdXNlIHN0ZDo6ZnM7CiAgICBsZXQgZW50cmllcyA9IGZzOjpyZWFkX2RpcihkaXJlY3RvcnkpCiAgICAgICAgLm1hcF9lcnIofGV8IGZvcm1hdCEoIkNhbm5vdCByZWFkIGRpcmVjdG9yeSAne30nOiB7fSIsIGRpcmVjdG9yeSwgZSkpPzsKCiAgICBsZXQgbXV0IHRyYWNrcyA9IFZlYzo6bmV3KCk7CiAgICBmb3IgZW50cnkgaW4gZW50cmllcyB7CiAgICAgICAgbGV0IE9rKGVudHJ5KSA9IGVudHJ5IGVsc2UgeyBjb250aW51ZSB9OwogICAgICAgIGxldCBwYXRoID0gZW50cnkucGF0aCgpOwogICAgICAgIGlmIHBhdGguaXNfZGlyKCkgewogICAgICAgICAgICBsZXQgbmFtZSA9IHBhdGguZmlsZV9uYW1lKCkuYW5kX3RoZW4ofG58IG4udG9fc3RyKCkpLnVud3JhcF9vcigiIik7CiAgICAgICAgICAgIGlmIG5hbWUgPT0gImlUdW5lcyIgfHwgbmFtZSA9PSAiQXBwbGUiIHsgY29udGludWU7IH0KICAgICAgICAgICAgaWYgbGV0IE9rKHN1Yl90cmFja3MpID0gbGlzdF9tdXNpYygmcGF0aC50b19zdHJpbmdfbG9zc3koKSkgewogICAgICAgICAgICAgICAgdHJhY2tzLmV4dGVuZChzdWJfdHJhY2tzKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBjb250aW51ZTsKICAgICAgICB9CiAgICAgICAgbGV0IGV4dCA9IHBhdGguZXh0ZW5zaW9uKCkuYW5kX3RoZW4ofGV8IGUudG9fc3RyKCkpLnVud3JhcF9vcigiIik7CiAgICAgICAgaWYgIWNyYXRlOjpkZXZpY2VzOjppc19zdXBwb3J0X2V4dGVuc2lvbihleHQpIHsgY29udGludWU7IH0KICAgICAgICBpZiBsZXQgT2sodHJhY2spID0gcmVhZF90YWcocGF0aC50b19zdHIoKS51bndyYXBfb3IoIiIpKSB7CiAgICAgICAgICAgIHRyYWNrcy5wdXNoKHRyYWNrKTsKICAgICAgICB9CiAgICB9CiAgICBPayh0cmFja3MpCn0KCi8vLyBXcml0ZSBJRDMgdGFncyB0byBhbiBhdWRpbyBmaWxlCnB1YiBmbiB3cml0ZV90YWcoCiAgICBmaWxlX3BhdGg6ICZzdHIsCiAgICB0aXRsZTogT3B0aW9uPCZzdHI+LAogICAgYXJ0aXN0OiBPcHRpb248JnN0cj4sCiAgICBhbGJ1bTogT3B0aW9uPCZzdHI+LAogICAgX2dlbnJlOiBPcHRpb248JnN0cj4sCiAgICBfeWVhcjogT3B0aW9uPHUzMj4sCikgLT4gUmVzdWx0PCgpLCBTdHJpbmc+IHsKICAgIGxldCBtdXQgdGFnID0gaWQzOjpUYWc6OnJlYWRfZnJvbV9wYXRoKGZpbGVfcGF0aCkKICAgICAgICAubWFwX2Vycih8ZXwgZm9ybWF0ISgiQ2Fubm90IG9wZW4gZmlsZSAne30nOiB7fSIsIGZpbGVfcGF0aCwgZSkpPzsKICAgIGlmIGxldCBTb21lKHQpID0gdGl0bGUgeyB0YWcuc2V0X3RpdGxlKHQpOyB9CiAgICBpZiBsZXQgU29tZShhKSA9IGFydGlzdCB7IHRhZy5zZXRfYXJ0aXN0KGEpOyB9CiAgICBpZiBsZXQgU29tZShhbCkgPSBhbGJ1bSB7IHRhZy5zZXRfYWxidW0oYWwpOyB9CiAgICB0YWcuc2F2ZV90b19wYXRoKGZpbGVfcGF0aCkKICAgICAgICAubWFwX2Vycih8ZXwgZm9ybWF0ISgiRmFpbGVkIHRvIHNhdmUgdGFnczoge30iLCBlKSk/CiAgICBPaygoKSkKfQ==
+// PodBox — Music & Media Tag Management Module
+// Reads and writes ID3 tags using the `id3` crate for MP3/M4A support
+// Also handles music library enumeration on connected iPod devices
+
+use serde::{Deserialize, Serialize};
+
+/// Represents an audio track with its metadata
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct AudioTrack {
+    pub id: String,
+    pub path: String,
+    pub title: String,
+    pub artist: String,
+    pub album: String,
+    pub genre: String,
+    pub year: u32,
+    pub track_number: u32,
+    pub track_total: u32,
+    pub duration: u32,
+    pub bitrate: u32,
+    pub sample_rate: u32,
+    pub has_cover_art: bool,
+    pub cover_path: Option<String>,
+    pub file_size: u64,
+    pub is_supported: bool,
+}
+
+/// Directory listing from iPod filesystem
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct DirectoryInfo {
+    pub path: String,
+    pub is_directory: bool,
+    pub file_count: usize,
+    pub total_size: u64,
+}
+
+/// Read ID3 tags from an audio file
+pub fn read_tag(file_path: &str) -> Result<AudioTrack, String> {
+    // Use std::fs to check file exists first
+    let meta = std::fs::metadata(file_path)
+        .map_err(|e| format!("Cannot access file '{}': {}", file_path, e))?;
+
+    if !meta.is_file() {
+        return Err(format!("'{}' is not a file", file_path));
+    }
+
+    // Try parsing with the id3 crate (supports MP3 ID3v2.2/2.3/2.4, AAC, etc.)
+    match id3::Tag::read_from_path(file_path) {
+        Ok(tag) => Ok(AudioTrack {
+            id: uuid::Uuid::new_v4().to_string(),
+            path: file_path.to_string(),
+            title: tag.title().unwrap_or("").to_string(),
+            artist: tag.artist().unwrap_or("").to_string(),
+            album: tag.album().unwrap_or("").to_string(),
+            genre: tag.genre().unwrap_or("").to_string(),
+            year: tag.year().unwrap_or(0),
+            track_number: tag.track().unwrap_or(0).try_into().unwrap_or(0),
+            track_total: tag.track_total().unwrap_or(0).try_into().unwrap_or(0),
+            duration: 0,   // Duration requires audio decoding — would use audiosniffer or ffprobe later
+            bitrate: 0,    // Bitrate requires reading the audio stream
+            sample_rate: 44100,
+            has_cover_art: tag.picture_iter().next().is_some(),
+            cover_path: None,
+            file_size: meta.len(),
+            is_supported: crate::devices::is_support_extension(file_path),
+        }),
+        Err(e) => {
+            // If id3 crate fails, fall back to raw ID3 parsing
+            parse_raw_tags(file_path)
+                .ok_or_else(|| format!("Failed to read tags from '{}': {}", file_path, e))
+        }
+    }
+}
+
+/// List music files from a directory recursively
+pub fn list_music(directory: &str) -> Result<Vec<AudioTrack>, String> {
+    use std::fs;
+
+    let entries = fs::read_dir(directory)
+        .map_err(|e| format!("Cannot read directory '{}': {}", directory, e))?;
+
+    let mut tracks = Vec::new();
+
+    for entry in entries {
+        let Ok(entry) = entry else { continue };
+        let path = entry.path();
+
+        if path.is_dir() {
+            // Recurse into subdirectories (skip iTunes library folders)
+            let name = path.file_name()
+                .and_then(|n| n.to_str())
+                .unwrap_or("");
+            if name == "iTunes" || name == "Apple" {
+                continue;
+            }
+            // Recursively search subdirs for music
+            match list_music(&path.to_string_lossy()) {
+                Ok(sub_tracks) => tracks.extend(sub_tracks),
+                Err(_) => continue,
+            }
+            continue;
+        }
+
+        let ext = path.extension()
+            .and_then(|e| e.to_str())
+            .unwrap_or("");
+
+        if !crate::devices::is_support_extension(ext) {
+            continue;
+        }
+
+        if let Ok(track) = read_tag(path.to_str().unwrap_or("")) {
+            tracks.push(track);
+        }
+    }
+
+    Ok(tracks)
+}
+
+/// Write ID3 tags to an audio file
+pub fn write_tag(
+    file_path: &str,
+    title: Option<&str>,
+    artist: Option<&str>,
+    album: Option<&str>,
+    genre: Option<&str>,
+    year: Option<u32>,
+    _cover_path: Option<&str>,
+) -> Result<(), String> {
+    // Open existing tag or create new one
+    let mut tag = id3::Tag::read_from_path(file_path)
+        .map_err(|e| format!("Cannot open file '{}': {}", file_path, e))?;
+
+    if let Some(t) = title { tag.set_title(t); }
+    if let Some(a) = artist { tag.set_artist(a); }
+    if let Some(al) = album { tag.set_album(al); }
+    if let Some(g) = genre { tag.set_genre(g); }
+    if let Some(y) = year { tag.set_year(y); }
+
+    // Handle cover art (would load image bytes here)
+    // if let Some(cp) = _cover_path { ... load_image_and_set_picture(...) }
+
+    tag.save_to_path(file_path)
+        .map_err(|e| format!("Failed to save tags: {}", e))?;
+
+    Ok(())
+}
+
+/// Fall-back raw ID3v2 parser when the id3 crate fails
+fn parse_raw_tags(file_path: &str) -> Option<AudioTrack> {
+    let content = std::fs::read(file_path)
+        .ok()?;
+
+    if content.len() < 10 || &content[0..3] != b"ID3" {
+        return None;
+    }
+
+    let version = content[6];
+    let _major = version; // ID3v2.2=2, 2.3=3, 2.4=4
+
+    // Parse frame size (skip extended header if present)
+    let mut offset = 6_usize;
+    if content.len() > 10 && (content[5] & 0x40) != 0 {
+        // Extended header present
+        if content.len() > 16 {
+            offset += (content[10] as usize) << 24 | (content[11] as usize) << 16 |
+                      (content[12] as usize) << 8 | (content[13] as usize);
+            // Size is sync-safe int
+            let _ext_size: usize = ((content[10] as usize) << 21) |
+                                   ((content[11] as usize) << 14) |
+                                   ((content[12] as usize) << 7) |
+                                   (content[13] as usize);
+        }
+    }
+
+    let mut title = String::from("Unknown Title");
+    let mut artist = String::from("Unknown Artist");
+    let mut album = String::from("Unknown Album");
+    let mut genre = String::new();
+
+    while offset + 10 <= content.len() {
+        let frame_id = std::str::from_utf8(&content[offset..offset+4]);
+        let frame_id = match frame_id { Ok(s) => s, Err(_) => { offset += 1; continue; } };
+
+        if frame_id.starts_with('\0') { break; } // Padding reached
+
+        let frame_size_bytes = &content[offset+4..offset+8];
+        // Sync-safe integer decode
+        let frame_size: usize = (frame_size_bytes[0] as usize) << 21 |
+                                (frame_size_bytes[1] as usize) << 14 |
+                                (frame_size_bytes[2] as usize) << 7 |
+                                (frame_size_bytes[3] as usize);
+
+        if offset + 10 + frame_size > content.len() { break; }
+
+        let value_start = offset + 10;
+        let encoding = content[value_start];
+        let value_end = content[value_start..value_start + frame_size]
+            .iter()
+            .position(|&b| b == 0)
+            .unwrap_or(frame_size.min(content.len() - value_start));
+
+        let value = match encoding {
+            0 | 3 => String::from_utf8_lossy(
+                &content[value_start + 1 .. value_start + 1 + value_end]
+            ).trim_end_matches('\0').to_string(),
+            _ => String::new(),
+        };
+
+        match frame_id {
+            "TIT2" if !value.is_empty() => title = value,
+            "TPE1" if !value.is_empty() => artist = value,
+            "TALB" if !value.is_empty() => album = value,
+            "TCON" if !value.is_empty() => genre = value.trim_matches(|c| c == '(' || c == ')').to_string(),
+            _ => {}
+        }
+
+        offset += 10 + frame_size;
+    }
+
+    Some(AudioTrack {
+        id: uuid::Uuid::new_v4().to_string(),
+        path: file_path.to_string(),
+        title,
+        artist,
+        album,
+        genre,
+        year: 0,
+        track_number: 0,
+        track_total: 0,
+        duration: 0,
+        bitrate: 0,
+        sample_rate: 44100,
+        has_cover_art: false,
+        cover_path: None,
+        file_size: content.len() as u64,
+        is_supported: true,
+    })
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn test_parse_ext() {
+        assert!(crate::devices::is_support_extension(".mp3"));
+        assert!(crate::devices::is_support_extension(".m4a"));
+        assert!(!crate::devices::is_support_extension(".exe"));
+    }
+}

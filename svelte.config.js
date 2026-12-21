@@ -1,1 +1,8 @@
-aW1wb3J0IHsgdml0ZVByZXByb2Nlc3MgfSBmcm9tICdAc3ZlbHRlanMvdml0ZS1wbHVnaW4tc3ZlbHRlJzsKCmV4cG9ydCBkZWZhdWx0IHsKICBwcmVwcm9jZXNzOiBbdml0ZVByZXByb2Nlc3MoKV0sCiAgY29tcGlsZXJPcHRpb25zOiB7IHJ1bmVzOiB0cnVlIH0sCn07Cg==
+import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
+
+export default {
+  preprocess: [vitePreprocess()],
+  compilerOptions: {
+    runes: true,
+  },
+};

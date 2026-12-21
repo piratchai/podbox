@@ -1,1 +1,6 @@
-aW1wb3J0IHsgZGVmaW5lQ29uZmlnIH0gZnJvbSAndml0ZSc7CmltcG9ydCB7IHN2ZWx0ZSB9IGZyb20gJ0BzdmVsdGVqcy92aXRlLXBsdWdpbi1zdmVsdGUnOwoKZXhwb3J0IGRlZmF1bHQgZGVmaW5lQ29uZmlnKHsgcGx1Z2luczogW3N2ZWx0ZSgpXSB9KTsK
+import { defineConfig } from 'vite';
+import { svelte } from '@sveltejs/vite-plugin-svelte';
+
+export default defineConfig({
+  plugins: [svelte()],
+});

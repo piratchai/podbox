@@ -1,1 +1,95 @@
-Ly8gUG9kQm94IOKAlCBTdG9yYWdlIC8gQ29uZmlndXJhdGlvbiBVdGlsaXRpZXMKdXNlIHNlcmRlOjp7RGVzZXJpYWxpemUsIFNlcmlhbGl6ZX07CnVzZSBzdGQ6OnN5bmM6Ok11dGV4OwoKI1tkZXJpdmUoRGVidWcsIENsb25lLCBTZXJpYWxpemUsIERlc2VyaWFsaXplKV0KcHViIHN0cnVjdCBBcHBTZXR0aW5ncyB7CiAgICBwdWIgYXV0b19jb25uZWN0OiBib29sLAogICAgcHViIGRlZmF1bHRfc3luY19wYXRoOiBTdHJpbmcsCiAgICBwdWIgdGhlbWU6IFRoZW1lTW9kZSwKICAgIHB1YiBsYW5ndWFnZTogU3RyaW5nLAogICAgcHViIG5vdGlmaWNhdGlvbnNfZW5hYmxlZDogYm9vbCwKICAgIHB1YiBhcGlfdG9rZW46IFN0cmluZywKfQoKI1tkZXJpdmUoRGVidWcsIENsb25lLCBTZXJpYWxpemUsIERlc2VyaWFsaXplLCBQYXJ0aWFsRXEpXQpwdWIgZW51bSBUaGVtZU1vZGUgewogICAgRGFyaywKICAgIExpZ2h0LAogICAgU3lzdGVtLAp9CgppbXBsIERlZmF1bHQgZm9yIEFwcFNldHRpbmdzIHsKICAgIGZuIGRlZmF1bHQoKSAtPiBTZWxmIHsKICAgICAgICBTZWxmIHsKICAgICAgICAgICAgYXV0b19jb25uZWN0OiB0cnVlLAogICAgICAgICAgICBkZWZhdWx0X3N5bmNfcGF0aDogU3RyaW5nOjpuZXcoKSwKICAgICAgICAgICAgdGhlbWU6IFRoZW1lTW9kZTo6RGFyaywKICAgICAgICAgICAgbGFuZ3VhZ2U6ICJlbiIudG9fc3RyaW5nKCksCiAgICAgICAgICAgIG5vdGlmaWNhdGlvbnNfZW5hYmxlZDogdHJ1ZSwKICAgICAgICAgICAgYXBpX3Rva2VuOiBTdHJpbmc6Om5ldygpLAogICAgICAgIH0KICAgIH0KfQoKc3RhdGljIFNFVFRJTkdTOiBNdXRleDxPcHRpb248QXBwU2V0dGluZ3M+PiA9IE11dGV4OjpuZXcoTm9uZSk7CgpwdWIgZm4gbG9hZF9zZXR0aW5ncygpIC0+IEFwcFNldHRpbmdzIHsKICAgIGlmIGxldCBTb21lKGFwcF9kaXIpID0gZGlyc19uZXh0Ojpjb25maWdfZGlyKCkgewogICAgICAgIGxldCBzZXR0aW5nc19wYXRoID0gYXBwX2Rpci5qb2luKCJwb2Rib3giKS5qb2luKCJzZXR0aW5ncy5qc29uIik7CiAgICAgICAgaWYgc2V0dGluZ3NfcGF0aC5leGlzdHMoKSB7CiAgICAgICAgICAgIGlmIGxldCBPayhkYXRhKSA9IHN0ZDo6ZnM6OnJlYWRfdG9fc3RyaW5nKCZzZXR0aW5nc19wYXRoKSB7CiAgICAgICAgICAgICAgICBpZiBsZXQgT2soc2V0dGluZ3MpID0gc2VyZGVfanNvbjo6ZnJvbV9zdHIoJmRhdGEpIHsgcmV0dXJuIHNldHRpbmdzOyB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CiAgICBBcHBTZXR0aW5nczo6ZGVmYXVsdCgpCn0KCnB1YiBmbiBzYXZlX3NldHRpbmdzKHNldHRpbmdzOiAmQXBwU2V0dGluZ3MpIC0+IFJlc3VsdDwoKSwgU3RyaW5nPiB7CiAgICBpZiBsZXQgU29tZShhcHBfZGlyKSA9IGRpcnNfbmV4dDo6Y29uZmlnX2RpcigpIHsKICAgICAgICBsZXQgcG9kYm94X2RpciA9IGFwcF9kaXIuam9pbigicG9kYm94Iik7CiAgICAgICAgc3RkOjpmczo6Y3JlYXRlX2Rpcl9hbGwoJnBvZGJveF9kaXIpLm1hcF9lcnIofGV8IGUudG9fc3RyaW5nKCkpPzsKICAgICAgICBsZXQgc2V0dGluZ3NfcGF0aCA9IHBvZGJveF9kaXIuam9pbigic2V0dGluZ3MuanNvbiIpOwogICAgICAgIGxldCBkYXRhID0gc2VyZGVfanNvbjo6dG9fc3RyaW5nX3ByZXR0eShzZXR0aW5ncykubWFwX2Vycih8ZXwgZS50b19zdHJpbmcoKSk/OwogICAgICAgIHN0ZDo6ZnM6OndyaXRlKCZzZXR0aW5nc19wYXRoLCBkYXRhKQogICAgICAgICAgICAubWFwX2Vycih8ZXwgZm9ybWF0ISgiQ2Fubm90IHdyaXRlIHNldHRpbmdzOiB7fSIsIGUpKT87CiAgICAgICAgKlNFVFRJTkdTLmxvY2soKS51bndyYXAoKSA9IFNvbWUoc2V0dGluZ3MuY2xvbmUoKSk7CiAgICAgICAgT2soKCkpCiAgICB9IGVsc2UgewogICAgICAgIEVycigiQ2Fubm90IGRldGVybWluZSBjb25maWcgZGlyZWN0b3J5Ii50b19zdHJpbmcoKSkKICAgIH0KfQoKcHViIGZuIGluaXRfc2V0dGluZ3MoKSAtPiBBcHBTZXR0aW5ncyB7CiAgICBsZXQgc2V0dGluZ3MgPSBsb2FkX3NldHRpbmdzKCk7CiAgICAqU0VUVElOR1MubG9jaygpLnVud3JhcCgpID0gU29tZShzZXR0aW5ncy5jbG9uZSgpKTsKICAgIHNldHRpbmdzCn0K
+// PodBox — Storage / Configuration Utilities
+// Handles reading/writing app settings and user preferences
+
+use serde::{Deserialize, Serialize};
+use std::path::PathBuf;
+use std::sync::Mutex;
+
+/// Application-wide settings
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct AppSettings {
+    /// Auto-connect on startup
+    pub auto_connect: bool,
+    /// Default sync destination path
+    pub default_sync_path: String,
+    /// Theme preference (dark/light)
+    pub theme: ThemeMode,
+    /// Language code
+    pub language: String,
+    /// Whether to show notifications
+    pub notifications_enabled: bool,
+    /// Last used shop API token
+    pub api_token: String,
+}
+
+impl Default for AppSettings {
+    fn default() -> Self {
+        Self {
+            auto_connect: true,
+            default_sync_path: String::new(),
+            theme: ThemeMode::Dark,
+            language: "en".to_string(),
+            notifications_enabled: true,
+            api_token: String::new(),
+        }
+    }
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize, PartialEq)]
+pub enum ThemeMode {
+    Dark,
+    Light,
+    System,
+}
+
+/// Thread-safe settings state
+static SETTINGS: Mutex<Option<AppSettings>> = Mutex::new(None);
+
+/// Load settings from disk
+pub fn load_settings() -> AppSettings {
+    // Try loading from app directory
+    if let Some(app_dir) = dirs_next::config_dir() {
+        let settings_path = app_dir.join("podbox").join("settings.json");
+        if settings_path.exists() {
+            if let Ok(data) = std::fs::read_to_string(&settings_path) {
+                if let Ok(settings) = serde_json::from_str(&data) {
+                    return settings;
+                }
+            }
+        }
+    }
+    
+    AppSettings::default()
+}
+
+/// Save settings to disk
+pub fn save_settings(settings: &AppSettings) -> Result<(), String> {
+    if let Some(app_dir) = dirs_next::config_dir() {
+        let podbox_dir = app_dir.join("podbox");
+        std::fs::create_dir_all(&podbox_dir).map_err(|e| e.to_string())?;
+        
+        let settings_path = podbox_dir.join("settings.json");
+        let data = serde_json::to_string_pretty(settings)
+            .map_err(|e| e.to_string())?;
+        
+        std::fs::write(&settings_path, data)
+            .map_err(|e| format!("Cannot write settings: {}", e))?;
+        
+        *SETTINGS.lock().unwrap() = Some(settings.clone());
+        Ok(())
+    } else {
+        Err("Cannot determine config directory".to_string())
+    }
+}
+
+/// Get current settings in memory
+pub fn get_current_settings() -> Option<AppSettings> {
+    SETTINGS.lock().unwrap().clone()
+}
+
+/// Initialize settings on startup
+pub fn init_settings() -> AppSettings {
+    let settings = load_settings();
+    *SETTINGS.lock().unwrap() = Some(settings.clone());
+    settings
+}
