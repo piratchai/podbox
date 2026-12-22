@@ -26,6 +26,7 @@ Thumbs.db
 
 # Tauri artifacts
 *.tauri
+src-tauri/gen/
 
 # Logs
 *.log

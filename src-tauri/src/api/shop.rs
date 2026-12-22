@@ -30,6 +30,7 @@ pub struct PurchaseResponse {
 }
 
 /// Fetch the current shop catalog (music available for purchase)
+#[tauri::command]
 pub async fn get_shop_catalog(_token: &str) -> Result<Vec<ShopTrack>, String> {
     // In production, call the shop API endpoint
     // GET https://api.podbox.app/v1/catalog?token=<auth_token>
@@ -66,6 +67,7 @@ pub async fn get_shop_catalog(_token: &str) -> Result<Vec<ShopTrack>, String> {
 }
 
 /// Purchase a specific track
+#[tauri::command]
 pub async fn purchase_track(
     _token: &str,
     track_id: &str,

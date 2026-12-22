@@ -15,7 +15,7 @@
     "@tauri-apps/api": "^2"
   },
   "devDependencies": {
-    "@sveltejs/vite-plugin-svelte": "^4",
+    "@sveltejs/vite-plugin-svelte": "^5",
     "svelte": "^5",
     "svelte-check": "^4",
     "typescript": "^5",

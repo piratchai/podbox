@@ -1,4 +1,4 @@
-<script>
+<script lang="ts">
   import { onMount } from 'svelte';
   import Sidebar from './components/Sidebar.svelte';
   import Dashboard from './components/Dashboard.svelte';
@@ -7,8 +7,8 @@
   import { activeTab, deviceList } from './stores/index.svelte';
   import type { IpodDevice } from './stores/devices.svelte';
   
-  // Use runes for derived state (Svelte 5)
-  export let selectedDevice: IpodDevice | null = $state(null);
+  // Svelte 5 runes: props come from $props(), not `export let`
+  let { selectedDevice = null }: { selectedDevice?: IpodDevice | null } = $props();
 
   function handleRefresh() {
     // Would call tauri::invoke('refresh_devices') here
@@ -27,11 +27,11 @@
 </script>
 
 <div class="app-layout">
-  <Sidebar bind:activeTab />
-  
+  <Sidebar activeTab={activeTab} />
+
   <main class="main-content" on:dragover|preventDefault on:drop={handleDrop}>
     {#if $activeTab === 'dashboard'}
-      <Dashboard devices={$deviceList} selectedDevice={selectedDevice} on:refresh={handleRefresh} />
+      <Dashboard devices={$deviceList} selectedDevice={selectedDevice} onrefresh={handleRefresh} />
     {:else if $activeTab === 'shop'}
       <Shop />
     {:else if $activeTab === 'usage'}

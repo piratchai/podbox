@@ -2,7 +2,7 @@
   // Sidebar — Navigation component
   // Uses Svelte 5 rungs + two-way binding on activeTab
   
-  export let activeTab;
+  let { activeTab } = $props();
   
   const navItems = [
     { id: 'dashboard', label: 'Dashboard', icon: '🏠' },
@@ -10,8 +10,8 @@
     { id: 'usage', label: 'Usage', stats: '47', icon: '📊' },
   ];
 
-  $: deviceCount = 0; // Would come from store.deviceList.length
-  $: connected = deviceCount > 0;
+  const deviceCount = 0; // Would come from store.deviceList.length
+  const connected = deviceCount > 0;
 
   function handleRefresh() {
     console.log('🔄 Refresh USB devices');

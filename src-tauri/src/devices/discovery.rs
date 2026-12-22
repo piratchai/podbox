@@ -59,6 +59,7 @@ const MODEL_NAMES: &[(u16, &str)] = &[
 ];
 
 /// Discover all connected iPod devices via USB
+#[tauri::command]
 pub fn find_all() -> Result<DeviceList, String> {
     let context = Context::new().map_err(|e| format!("Failed to init USB context: {}", e))?;
     
@@ -109,20 +110,24 @@ pub fn find_all() -> Result<DeviceList, String> {
         .map(|d| d.as_secs().to_string())
         .unwrap_or("0".to_string());
     
+    let count = devices_found.len();
+
     Ok(DeviceList {
         devices: devices_found,
-        count: devices_found.len(),
+        count,
         last_scanned,
     })
 }
 
 /// Get detailed info for a specific device by serial
+#[tauri::command]
 pub fn get_device_info(_serial: &str) -> Result<Option<IpodDevice>, String> {
     // Would open device handle + parse iTunesDB filesystem
     Ok(None)
 }
 
 /// Refresh device list (re-scan USB bus)
+#[tauri::command]
 pub fn refresh_devices() -> Result<DeviceList, String> {
     find_all()
 }

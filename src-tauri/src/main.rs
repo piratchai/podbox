@@ -21,6 +21,7 @@ fn main() {
             devices::discovery::find_all,
             devices::discovery::get_device_info,
             devices::discovery::refresh_devices,
+            devices::rockwheel::rockwheel_logs,
             // Media operations
             media::tags::list_music,
             media::tags::read_tag,

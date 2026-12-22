@@ -1,14 +1,15 @@
 <script>
   // Dashboard — Main view showing connected iPod info, storage, actions
   
-  export let devices = [];
-  export let selectedDevice = null;
-  
-  $: active = devices.length > 0 ? (selectedDevice || devices[0]) : null;
-  $: usedBytes = active?.capacity - active?.remain_capacity ?? 0;
-  $: percent = active && active.capacity > 0 
-    ? Math.round((usedBytes / active.capacity) * 100) 
-    : 0;
+  let { devices = [], selectedDevice = null, onrefresh = () => {} } = $props();
+
+  const active = $derived(devices.length > 0 ? (selectedDevice || devices[0]) : null);
+  const usedBytes = $derived(active ? active.capacity - active.remain_capacity : 0);
+  const percent = $derived(
+    active && active.capacity > 0
+      ? Math.round((usedBytes / active.capacity) * 100)
+      : 0
+  );
 
   function formatBytes(bytes) {
     if (bytes === 0) return '0 B';
@@ -36,7 +37,7 @@
       <div class="empty-icon">🎧</div>
       <h3>No iPod detected</h3>
       <p>Connect your iPod and click Refresh to get started.</p>
-      <button class="btn btn-primary" on:click={() => $dispatch('refresh')}>
+      <button class="btn btn-primary" on:click={onrefresh}>
         🔄 Refresh Devices
       </button>
     </div>
@@ -44,9 +45,8 @@
     <!-- Device Selection Cards -->
     <div class="device-grid">
       {#each devices as device (device.id)}
-        <div 
+        <div
           class={`device-card ${active?.id === device.id ? 'selected' : ''}`}
-          on:click={() => /* would set selectedDevice */}
         >
           <div class="device-icon">
             <span class="emoji">📱</span>

@@ -1,11 +1,9 @@
 <script>
   // Toast notification component — replaces frmAlert from original app
-  export let message = '';
-  export let type = 'info'; // 'success' | 'warning' | 'error' | 'info'
-  export let visible = false;
-  
-  $: icon = { success: '✅', warning: '⚠️', error: '❌', info: 'ℹ️' }[type];
-  $: cls = `alert alert-{type}`;
+  let { message = '', type = 'info', visible = false } = $props();
+
+  const icon = $derived({ success: '✅', warning: '⚠️', error: '❌', info: 'ℹ️' }[type]);
+  const cls = $derived(`alert alert-${type}`);
 </script>
 
 {#if visible}

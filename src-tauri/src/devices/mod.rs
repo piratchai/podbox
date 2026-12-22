@@ -2,6 +2,7 @@
 // Handles discovery, enumeration and basic operations for connected iPod devices
 
 pub mod discovery;
+pub mod rockwheel;
 
 use serde::{Deserialize, Serialize};
 use uuid::Uuid;
@@ -102,8 +103,21 @@ pub fn size_suffix(mut bytes: u64) -> String {
 }
 
 /// Check if a file extension is supported for syncing
+///
+/// Accepts an extension with or without its leading dot (`"mp3"`, `".mp3"`) or
+/// a whole path (`"/iPod_Control/Music/F00/song.MP3"`), which is how the
+/// callers in `media::tags` pass it. Matching is case-insensitive.
 pub fn is_support_extension(ext: &str) -> bool {
-    SUPPORTED_EXTENSIONS.contains(&ext.to_lowercase().as_str())
+    let lower = ext.to_lowercase();
+    let name = lower.rsplit(['/', '\\']).next().unwrap_or("");
+    let ext = match name.rsplit_once('.') {
+        Some((_, suffix)) => suffix,
+        None => name,
+    };
+
+    SUPPORTED_EXTENSIONS
+        .iter()
+        .any(|supported| supported.trim_start_matches('.') == ext)
 }
 
 /// Get list of all supported file extensions

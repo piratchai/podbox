@@ -1,1 +1,35 @@
-ewogICJwcm9kdWN0TmFtZSI6ICJQb2RCb3giLAogICJ2ZXJzaW9uIjogIjAuMS4wIiwKICAiaWRlbnRpZmllciI6ICJhcHAucG9kYm94LmFwcCIsCiAgImJ1aWxkIjogewogICAgImZyb250ZW5kRGlzdCI6ICIuLi9kaXN0IiwKICAgICJvdXREaXIiOiAiLi4vZGlzdC10YXVyaSIsCiAgICAiYmVmb3JlRGV2Q29tbWFuZCI6ICJucG0gcnVuIGRldiIsCiAgICAiYmVmb3JlQnVpbGRDb21tYW5kIjogIm5wbSBydW4gYnVpbGQiCiAgfSwKICAiYXBwIjogewogICAgIndpdGhHbG9iYWxUYXVyaSI6IHRydWUsCiAgICAid2luZG93cyI6IFt7CiAgICAgICJ0aXRsZSI6ICJQb2RCb3giLAogICAgICAid2lkdGgiOiAxMDI0LAogICAgICAiaGVpZ2h0IjogNzY4LAogICAgICAicmVzaXphYmxlIjogdHJ1ZSwKICAgICAgImNlbnRlciI6IHRydWUKICAgIH1dLAogICAgInNlY3VyaXR5Q3NwIjogImRlZmF1bHQtc3JjICdzZWxmJzsgaW1nLXNyYyAnc2VsZicgaHR0cHM6IGRhdGE6OyBzdHlsZS1zcmMgJ3NlbGYnICd1bnNhZmUtaW5saW5lJyIKICB9LAogICJidW5kbGUiOiB7CiAgICAiYWN0aXZlIjogdHJ1ZSwKICAgICJ0YXJnZXRzIjogImFsbCIsCiAgICAiaWNvbiI6IFsiaWNvbnMvMzJ4MzIucG5nIiwiaWNvbnMvMTI4eDEyOC5wbmciLCJpY29ucy9pY29uLmljbnMiLCJpY29ucy9pY29uLmljbyJdCiAgfQp9Cg==
+{
+  "productName": "PodBox",
+  "version": "0.1.0",
+  "identifier": "app.podbox.app",
+  "build": {
+    "frontendDist": "../dist",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "PodBox",
+        "width": 1024,
+        "height": 768,
+        "resizable": true,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' https: data:; style-src 'self' 'unsafe-inline'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ]
+  }
+}

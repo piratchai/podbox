@@ -2,6 +2,7 @@
 // Reads and writes ID3 tags using the `id3` crate for MP3/M4A support
 // Also handles music library enumeration on connected iPod devices
 
+use id3::TagLike;
 use serde::{Deserialize, Serialize};
 
 /// Represents an audio track with its metadata
@@ -35,6 +36,7 @@ pub struct DirectoryInfo {
 }
 
 /// Read ID3 tags from an audio file
+#[tauri::command]
 pub fn read_tag(file_path: &str) -> Result<AudioTrack, String> {
     // Use std::fs to check file exists first
     let meta = std::fs::metadata(file_path)
@@ -53,13 +55,13 @@ pub fn read_tag(file_path: &str) -> Result<AudioTrack, String> {
             artist: tag.artist().unwrap_or("").to_string(),
             album: tag.album().unwrap_or("").to_string(),
             genre: tag.genre().unwrap_or("").to_string(),
-            year: tag.year().unwrap_or(0),
-            track_number: tag.track().unwrap_or(0).try_into().unwrap_or(0),
-            track_total: tag.track_total().unwrap_or(0).try_into().unwrap_or(0),
+            year: tag.year().unwrap_or(0).max(0) as u32,
+            track_number: tag.track().unwrap_or(0),
+            track_total: tag.total_tracks().unwrap_or(0),
             duration: 0,   // Duration requires audio decoding — would use audiosniffer or ffprobe later
             bitrate: 0,    // Bitrate requires reading the audio stream
             sample_rate: 44100,
-            has_cover_art: tag.picture_iter().next().is_some(),
+            has_cover_art: tag.pictures().next().is_some(),
             cover_path: None,
             file_size: meta.len(),
             is_supported: crate::devices::is_support_extension(file_path),
@@ -73,6 +75,7 @@ pub fn read_tag(file_path: &str) -> Result<AudioTrack, String> {
 }
 
 /// List music files from a directory recursively
+#[tauri::command]
 pub fn list_music(directory: &str) -> Result<Vec<AudioTrack>, String> {
     use std::fs;
 
@@ -118,6 +121,7 @@ pub fn list_music(directory: &str) -> Result<Vec<AudioTrack>, String> {
 }
 
 /// Write ID3 tags to an audio file
+#[tauri::command]
 pub fn write_tag(
     file_path: &str,
     title: Option<&str>,
@@ -135,12 +139,12 @@ pub fn write_tag(
     if let Some(a) = artist { tag.set_artist(a); }
     if let Some(al) = album { tag.set_album(al); }
     if let Some(g) = genre { tag.set_genre(g); }
-    if let Some(y) = year { tag.set_year(y); }
+    if let Some(y) = year { tag.set_year(y as i32); }
 
     // Handle cover art (would load image bytes here)
     // if let Some(cp) = _cover_path { ... load_image_and_set_picture(...) }
 
-    tag.save_to_path(file_path)
+    tag.write_to_path(file_path, id3::Version::Id3v24)
         .map_err(|e| format!("Failed to save tags: {}", e))?;
 
     Ok(())
@@ -247,5 +251,12 @@ mod tests {
         assert!(crate::devices::is_support_extension(".mp3"));
         assert!(crate::devices::is_support_extension(".m4a"));
         assert!(!crate::devices::is_support_extension(".exe"));
+
+        // list_music passes a bare extension, read_tag a whole path.
+        assert!(crate::devices::is_support_extension("mp3"));
+        assert!(crate::devices::is_support_extension("/iPod_Control/Music/F00/song.MP3"));
+        assert!(crate::devices::is_support_extension("C:\\iPod_Control\\Music\\F00\\song.flac"));
+        assert!(!crate::devices::is_support_extension("/iPod_Control/Music/F00/song.exe"));
+        assert!(!crate::devices::is_support_extension("/iPod_Control/Music/F00/notes"));
     }
 }

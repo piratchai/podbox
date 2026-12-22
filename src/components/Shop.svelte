@@ -2,9 +2,10 @@
   // Music Shop component — browse, purchase, and sync tracks to connected iPod
   // Replaces the original shopButton_Click functionality
   
-  let catalog = [];
-  let loading = false;
-  let error = null;
+  // Runes mode: mutated state must be $state(...) or the UI never re-renders.
+  let catalog = $state([]);
+  let loading = $state(false);
+  let error = $state(null);
   
   async function loadCatalog() {
     loading = true;
